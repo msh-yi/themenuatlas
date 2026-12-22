@@ -182,25 +182,33 @@ def update(rows: list[dict], listed: list[dict], aliases: dict[tuple[str, str], 
 
 
 def locate(http: Http, rows: list[dict]) -> None:
-    """Website and coordinates for new rows, the way build_full_list.py finds them."""
+    """Website and coordinates for new rows, the way build_full_list.py finds them. A row whose
+    lookup fails stays without coordinates, and the next run tries it again."""
     try:
         wd = wikidata_restaurants(http)
     except httpx.HTTPError as e:  # one heavy query, which Wikidata often refuses
         print(f"Wikidata unavailable ({type(e).__name__}); OpenStreetMap only")
         wd = {}
     for x in rows:
-        items = wd.get((norm_name(x["name"]), x["country"]), {})
-        d = next(iter(items.values())) if len(items) == 1 else {}
-        osm = nominatim(http, x["name"], x["city"], x["country"]) or {}
-        for found, source in ((d, "wikidata-name"), (osm, "osm")):
-            if not x["website"] and clean_site(found.get("website", "")):
-                x["website"], x["website_source"] = clean_site(found["website"]), source
-            if not x["lat"] and found.get("lat") is not None:
-                x["lat"], x["lon"], x["coord_precision"] = round(found["lat"], 4), round(found["lon"], 4), "exact"
-        for precision, hit in (("city", lambda: x["city"] and city_center(http, x["city"], x["country"])),
-                               ("country", lambda: country_center(http, x["country"]))):
-            if not x["lat"] and (c := hit()):
-                x["lat"], x["lon"], x["coord_precision"] = round(c[0], 4), round(c[1], 4), precision
+        try:
+            _locate(http, x, wd)
+        except httpx.HTTPError as e:
+            print(f"lookup failed, left for the next run: {x['slug']} ({type(e).__name__})")
+
+
+def _locate(http: Http, x: dict, wd: dict) -> None:
+    items = wd.get((norm_name(x["name"]), x["country"]), {})
+    d = next(iter(items.values())) if len(items) == 1 else {}
+    osm = nominatim(http, x["name"], x["city"], x["country"]) or {}
+    for found, source in ((d, "wikidata-name"), (osm, "osm")):
+        if not x["website"] and clean_site(found.get("website", "")):
+            x["website"], x["website_source"] = clean_site(found["website"]), source
+        if not x["lat"] and found.get("lat") is not None:
+            x["lat"], x["lon"], x["coord_precision"] = round(found["lat"], 4), round(found["lon"], 4), "exact"
+    for precision, hit in (("city", lambda: x["city"] and city_center(http, x["city"], x["country"])),
+                           ("country", lambda: country_center(http, x["country"]))):
+        if not x["lat"] and (c := hit()):
+            x["lat"], x["lon"], x["coord_precision"] = round(c[0], 4), round(c[1], 4), precision
 
 
 def main():
@@ -236,7 +244,7 @@ def main():
         print(f"similar: {r['name']} | {r['location']} | {r['country']} ~ {x['slug']} | {x['name']} | {x['city']}")
     print({k: len(v) for k, v in done.items()})
     if args.apply:
-        locate(http, [x for _, x in done["new"]])
+        locate(http, [x for x in rows if not x["coord_precision"]])
         with FULL.open("w", newline="") as f:
             w = csv.DictWriter(f, fields)
             w.writeheader()
