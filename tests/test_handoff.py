@@ -11,7 +11,7 @@ from menudb.db import make_engine
 from menudb.db.models import (
     Component, Course, Ingredient, IngredientAlias, Menu, Restaurant, ReviewItem, Snapshot, Source,
 )
-from menudb.extract.schema import ExtractedMenu, PendingItem
+from menudb.extract.schema import ComponentOut, CourseOut, ExtractedMenu, PendingItem
 from menudb.normalize import content_hash
 
 
@@ -68,6 +68,11 @@ def test_queue_items_skips_known(bucket):
     k = handoff.key(handoff.PENDING, "r", item.normalized_hash)
     handoff.storage.move(k, k.replace("pending/", "imported/"))
     assert handoff.queue_items([item]) == {"already_queued": 1}
+
+
+def test_schema_drops_nul_characters():
+    c = CourseOut(position=1, raw_text="to\x00mato", components=[ComponentOut(raw_term="to\x00mato")])
+    assert c.raw_text == c.components[0].raw_term == "tomato"
 
 
 def test_schema_normalizes_names_and_preparations():
