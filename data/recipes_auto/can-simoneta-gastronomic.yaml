@@ -1,0 +1,5 @@
+start: https://restaurantecansimoneta.com/es
+steps:
+- follow:
+    href_matches: CS_CENA\-ES\-2026\.pdf
+content: pdf

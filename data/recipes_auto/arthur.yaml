@@ -1,0 +1,5 @@
+start: https://www.eatwitharthur.com/menu
+steps:
+- follow:
+    href_matches: FOOD\-MENU\-FALL\-OCT\-2026\-46\.pdf
+content: pdf

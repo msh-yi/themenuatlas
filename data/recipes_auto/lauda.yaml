@@ -1,0 +1,5 @@
+start: https://www.laudarestaurant.com/
+steps:
+- follow:
+    href_matches: Lauda\-Bar\-Menu\-2026\.pdf
+content: pdf

@@ -20,6 +20,7 @@ Prints names, slugs and counts.
 
 import argparse
 import csv
+import math
 import re
 import sys
 from collections import defaultdict
@@ -198,16 +199,29 @@ def locate(http: Http, rows: list[dict]) -> None:
             print(f"lookup failed, left for the next run: {x['slug']} ({type(e).__name__})")
 
 
+def near_city(found: dict, center: tuple | None, km: float = 50) -> bool:
+    if found.get("lat") is None or not center:
+        return False
+    dy = (found["lat"] - center[0]) * 111
+    dx = (found["lon"] - center[1]) * 111 * math.cos(math.radians(center[0]))
+    return math.hypot(dx, dy) <= km
+
+
 def _locate(http: Http, x: dict, wd: dict) -> None:
     items = wd.get((norm_name(x["name"]), x["country"]), {})
     d = next(iter(items.values())) if len(items) == 1 else {}
+    # Wikidata is asked by name alone: its only Racines in France is in Rennes, not Nice
+    page = next((c for c in DISTRICTS_OF if f"{PREFIX}{c}@" in x["list_sources"]), None)
+    # "Landes – Magescq" is a department and a town, "Manhattan – Midtown" a borough and a part
+    towns = [page] if page else re.split(r"\s*[–—]\s*", x["city"])
+    if d and not any(near_city(d, city_center(http, t, x["country"])) for t in towns if t):
+        d = {}
     osm = nominatim(http, x["name"], x["city"], x["country"]) or {}
     for found, source in ((d, "wikidata-name"), (osm, "osm")):
         if not x["website"] and clean_site(found.get("website", "")):
             x["website"], x["website_source"] = clean_site(found["website"]), source
         if not x["lat"] and found.get("lat") is not None:
             x["lat"], x["lon"], x["coord_precision"] = round(found["lat"], 4), round(found["lon"], 4), "exact"
-    page = next((c for c in DISTRICTS_OF if f"{PREFIX}{c}@" in x["list_sources"]), None)
     for precision, hit in (("city", lambda: page and city_center(http, f"{x['city']}, {page}", x["country"])),
                            ("city", lambda: x["city"] and city_center(http, x["city"], x["country"])),
                            ("country", lambda: country_center(http, x["country"]))):

@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
-from update_michelin import set_stars, update  # noqa: E402
+from update_michelin import near_city, set_stars, update  # noqa: E402
 
 
 def row(slug, name, city, country, lists, page="Italy"):
@@ -56,3 +56,10 @@ def test_old_pages_neither_add_nor_overwrite():
                          listed("Akoya", "Turin", 1)], {})
     assert rows[0]["lists"] == "michelin:2026:3"
     assert [x["slug"] for _, x in done["new"]] == ["akoya"] and len(done["stale"]) == 1
+
+
+def test_a_wikidata_match_in_another_city_is_refused():
+    rennes, nice = (48.11, -1.68), (43.70, 7.27)
+    assert not near_city({"lat": rennes[0], "lon": rennes[1]}, nice)
+    assert near_city({"lat": 43.72, "lon": 7.30}, nice)
+    assert not near_city({"lat": 43.72, "lon": 7.30}, None)

@@ -1,0 +1,5 @@
+start: https://www.melosrestaurant.com/fr/menus/
+steps:
+- follow:
+    href_matches: CARTA\-MELOS\.pdf
+content: pdf
