@@ -72,7 +72,8 @@ def exclude(session: Session, items: list[dict], apply: bool = False, undo: bool
         if i["slug"] not in ids:
             continue
         rid = ids[i["slug"]]
-        wrong = _host(i["website"]) if i["reason"] == "search_rejected" else ""
+        # a row naming one menu by its hash means that menu, whatever site it came from
+        wrong = "" if i["hash"] else _host(i["website"])
         hit, back = set(), set()
         for m, h, reason, host in _menus(session, rid, i):
             from_wrong = not wrong or host == wrong

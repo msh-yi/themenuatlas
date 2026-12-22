@@ -324,3 +324,17 @@ def test_rejected_website_keeps_menus_from_the_real_website(session, bucket):
     session.refresh(menu)
     assert counts["menus_restored"] == 1 and menu.excluded_reason is None
     assert len(handoff.storage.list_keys(handoff.PENDING)) == 1
+
+
+@pytest.mark.db
+def test_exclusion_without_a_hash_spares_menus_from_the_real_website(session, bucket):
+    from menudb.exclude import exclude, items_from
+
+    menu = make_menu(session, bucket)  # from r.example, found after the aggregator link was cleared
+    row = {"slug": "r", "normalized_hash": "", "reason": "aggregator_host",
+           "website": "https://listing.example/r"}
+    assert exclude(session, items_from([], [row]), apply=True)["menus"] == 0
+    session.refresh(menu)
+    assert menu.excluded_reason is None
+    row["normalized_hash"] = menu.normalized_hash  # one named menu goes, whatever its site
+    assert exclude(session, items_from([], [row]))["menus"] == 1
