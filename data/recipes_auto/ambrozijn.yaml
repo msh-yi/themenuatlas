@@ -1,0 +1,5 @@
+start: https://www.restaurantambrozijn.nl/menu
+steps:
+- follow:
+    href_matches: 6b196da2571da10a61ecba5f_FRANS%20091226\.pdf
+content: pdf

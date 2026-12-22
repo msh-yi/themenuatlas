@@ -31,6 +31,7 @@ uv run menudb export-site               # site/data/data.json for the static sit
 uv run menudb exclude [--apply] [--undo]   # flag menus from wrongly matched websites (data/seed/rejected_websites.csv); exclude.yml
 uv run menudb discover --js --to-bucket   # find menus for data/seed/restaurants_full.csv; no database
 uv run python scripts/build_full_list.py --cache <dir> --fetch --geocode   # rebuild the full list
+uv run python scripts/update_michelin.py --cache <dir> --fetch [--apply]   # new Michelin guides into the full list, in place
 uv run menudb extract-auto --min-stars 2   # rule-based extraction, no LLM: pending/ -> extracted/ (docs/EXTRACTION.md)
 uv run menudb extract-io list          # extraction in a session: list/get/put via the bucket (docs/EXTRACTION.md)
 uv run menudb review pull --out <dir>  # ingredient review in a session: pull queue, push decisions

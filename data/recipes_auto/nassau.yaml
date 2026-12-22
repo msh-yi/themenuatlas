@@ -1,0 +1,5 @@
+start: https://prinsenhof.nl/nl/restaurant-nassau/
+steps:
+- follow:
+    href_matches: ALC\.NASSAU\.NED_\.pdf
+content: pdf

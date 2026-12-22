@@ -1,0 +1,5 @@
+start: https://kontuarpera.com/
+steps:
+- follow:
+    href_matches: kontuar_menu_A4_tr_23102026\.pdf
+content: pdf

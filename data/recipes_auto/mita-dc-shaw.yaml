@@ -1,0 +1,5 @@
+start: https://www.mitadc.com/menu
+steps:
+- follow:
+    href_matches: 96bbc3_1b2272b41e534b3b94659787ba651dc5\.pdf
+content: pdf

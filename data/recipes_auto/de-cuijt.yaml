@@ -1,0 +1,5 @@
+start: https://www.restaurant-decuijt.nl
+steps:
+- follow:
+    href_matches: RDC\-4032\-Celebration\-Menukaart\-EN\-OKT\-V2\-web\.pdf
+content: pdf

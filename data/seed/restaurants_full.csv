@@ -1854,7 +1854,7 @@ dolomieu,Dolomieu,Madonna di Campiglio,IT,46.227,10.827,https://www.dvchalet.it/
 domestic,Domestic,Aarhus,DK,56.1589,10.2115,http://www.restaurantdomestic.dk,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Denmark@1359685069,wikidata-name,exact
 dominique-bouchet,Dominique Bouchet,Tokyo – Chūō,JP,35.6769,139.7639,https://www.dominique-bouchet.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,search_browser,city
 domne,Domæne,Herning,DK,56.1561,8.8961,https://en.restaurantdomaene.dk/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Denmark@1359685069,osm,exact
-don-alfonso-1890,Don Alfonso 1890,,HK,43.6505,-79.3761,https://www.donalfonsotoronto.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Hong Kong and Macau@1392461211,osm,exact
+don-alfonso-1890,Don Alfonso 1890,Macau,HK,22.19,113.5439,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Hong Kong and Macau@1392461211,,city
 don-alfonso-1890-san-barbato,Don Alfonso 1890 San Barbato,Lavello,IT,41.0456,15.7908,https://sanbarbatoresort.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Italy@1377735762,search_browser,city
 don-alfonso-1890-sant-agata-sui-due-g,Don Alfonso 1890,Sant'Agata sui Due Golfi,IT,40.608,14.3739,https://www.donalfonso.com/,,michelin:2027:1;michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Italy@1388873894,search,exact
 don-geppi,Don Geppi,Sant'Agnello,IT,40.6315,14.3932,https://www.dongeppi.com/,,michelin:2027:1;michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Italy@1388873894,search,exact
@@ -4388,7 +4388,7 @@ vinho,Vinho,Gangnam,KR,37.5184,127.038,https://www.restaurantvinho.kr/,,michelin
 vintage,Vintage,Kontich,BE,51.1156,4.4378,https://www.vintagekontich.be/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Belgium and Luxembourg@1377857216,osm,exact
 vintage-1997,Vintage 1997,Turin – Centro,IT,45.0686,7.6763,https://www.vintage1997.com/,,michelin:2027:1;michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Italy@1388873894,search_browser,exact
 vista,Vista,Portimão,PT,37.1186,-8.5375,https://vistarestaurante.com,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Portugal@1379738728,wikidata-name,exact
-vista-restaurant-food-bar,Vista restaurant & food bar,Willemstad,NL,12.1067,-68.9351,https://www.vistawillemstad.nl/,,michelin:2026:1;michelin:2024:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,search_browser,city
+vista-restaurant-food-bar,Vista restaurant & food bar,Willemstad,NL,51.6917,4.438,https://www.vistawillemstad.nl/,,michelin:2026:1;michelin:2024:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,search_browser,city
 vistas,Vistas,Vila Nova de Cacela,PT,37.2085,-7.5494,https://vistasrestaurante.com/,,michelin:2026:0;michelin:2020:1,wikipedia:List of Michelin-starred restaurants in Portugal@1379738728,wikidata-name,exact
 vitantonio-lombardo,Vitantonio Lombardo,Matera,IT,40.6672,16.6128,https://www.vlristorante.it,,michelin:2027:1;michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Italy@1388873894,osm,exact
 vivanda,Vivanda,Brail,CH,46.6531,10.0329,https://www.inlain.ch/de/kulinarik/vivanda,,michelin:2024:1,wikipedia:List of Michelin-starred restaurants in Switzerland@1361746220,osm,exact
@@ -4675,65 +4675,65 @@ espacio-montoro,Espacio Montoro,Alicante,ES,38.3436,-0.4882,,,michelin:2027:1,wi
 flores-raras,Flores Raras,Valencia,ES,39.4697,-0.3763,https://floresraras.com/,,michelin:2027:2,wikipedia:List of Michelin-starred restaurants in Spain@1389236452,reviewed,city
 nazario-cano,Nazario Cano,Moraira,ES,38.6881,0.1345,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Spain@1389236452,,city
 toy,Toy,Dénia,ES,38.8408,0.1061,https://www.toyristorante.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Spain@1389236452,reviewed,city
-belen,Belén,Chiang Mai,TH,18.7883,98.9859,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
-china-house,China House,Bangkok,TH,13.7238,100.5148,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,exact
-duet-by-david-toutain,Duet by David Toutain,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
+belen,Belén,Chiang Mai,TH,18.7883,98.9859,https://restaurantbelen.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,reviewed,city
+china-house,China House,Bangkok,TH,13.7238,100.5148,https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-china-house,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,reviewed,exact
+duet-by-david-toutain,Duet by David Toutain,Bangkok,TH,13.7525,100.4935,https://www.duetbydavidtoutain.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,reviewed,city
 i-sang,I-Sang,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
 jaras,Jaras,Phuket,TH,7.9622,98.2837,https://phuket.intercontinental.com/dining/jaras,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,osm,exact
-liana,Liana,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
+liana,Liana,Bangkok,TH,13.7525,100.4935,https://www.lianarestaurant.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,reviewed,city
 machri,Machri,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
 omemo,Omemo,Phuket,TH,7.9366,98.3529,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
 sartoria,Sartoria,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
-tharn,Tharn,Bangkok,TH,13.7525,100.4935,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,,city
-abysse,Abysse,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+tharn,Tharn,Bangkok,TH,13.7525,100.4935,https://www.tharnbkk.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Thailand@1384965088,reviewed,city
+abysse,Abysse,Tokyo – Shibuya,JP,35.6769,139.7639,https://www.abysse.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 akasaka-shimabukuro,Akasaka Shimabukuro,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-alchimiste,Alchimiste,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+alchimiste,Alchimiste,Tokyo – Minato,JP,35.6769,139.7639,https://www.alchimiste.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 amarantos,Amarantos,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-apotheose,Apothéose,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+apotheose,Apothéose,Tokyo – Minato,JP,35.6769,139.7639,https://www.apotheose.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 azabujuban-fukuda,Azabujuban Fukuda,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 bottega,Bottega,Tokyo – Shibuya,JP,35.6494,139.7204,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,exact
-craftale,Craftale,Tokyo – Meguro,JP,35.6474,139.6965,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,exact
+craftale,Craftale,Tokyo – Meguro,JP,35.6474,139.6965,https://craftale-tokyo.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,exact
 cycle-by-mauro-colagreco,CYCLE by Mauro Colagreco,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 edomae-shinsaku,Edomae Shinsaku,Tokyo – Bunkyō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 edomae-sushi-hanabusa,Edomae Sushi Hanabusa,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 est-tokyo-chiyoda,Est,Tokyo – Chiyoda,JP,35.6878,139.7632,https://www.fourseasons.com/otemachi/dining/restaurants/est/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,osm,exact
 esterre-by-alain-ducasse,Esterre by Alain Ducasse,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-ewig,Ewig,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-faro,Faro,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-fushikino,Fushikino,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+ewig,Ewig,Tokyo – Minato,JP,35.6769,139.7639,https://ewig-tokyo.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+faro,Faro,Tokyo – Chūō,JP,35.6769,139.7639,https://faro.shiseido.co.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+fushikino,Fushikino,Tokyo – Shinjuku,JP,35.6769,139.7639,https://fushikino.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 ginza-kitagawa,Ginza Kitagawa,Tokyo – Chūō,JP,35.6721,139.7682,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,exact
-ginza-kousui,Ginza Kousui,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-gucci-osteria-da-massimo-bottura-tokyo,Gucci Osteria da Massimo Bottura Tokyo,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+ginza-kousui,Ginza Kousui,Tokyo – Chūō,JP,35.6769,139.7639,https://ginza-kousui.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+gucci-osteria-da-massimo-bottura-tokyo,Gucci Osteria da Massimo Bottura Tokyo,Tokyo – Chūō,JP,35.6769,139.7639,https://www.gucciosteria.com/en/tokyo,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 guchokuni,Guchokuni,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-hakunei,Hakunei,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+hakunei,Hakunei,Tokyo – Minato,JP,35.6769,139.7639,https://hakunei.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 heritage-by-kei-kobayashi,Héritage by Kei Kobayashi,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-higashiyama-muku,Higashiyama Muku,Tokyo – Meguro,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+higashiyama-muku,Higashiyama Muku,Tokyo – Meguro,JP,35.6769,139.7639,https://higashiyama-muku.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 hiroo-ishizaka,Hiroo Ishizaka,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-hortensia,Hortensia,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+hortensia,Hortensia,Tokyo – Chūō,JP,35.6769,139.7639,https://hortensiatokyo.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 hyakuyaku-by-tokuyamazushi,Hyakuyaku by Tokuyamazushi,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 il-ristorante-niko-romito-tokyo-chuo,Il Ristorante - Niko Romito,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-ippei-hanten,Ippei Hanten,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+ippei-hanten,Ippei Hanten,Tokyo – Minato,JP,35.6769,139.7639,https://ippei-hanten.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 itsuka,Itsuka,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 jizozushi,Jizozushi,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 jo,Jo,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 joel-robuchon-tokyo,Joël Robuchon Tokyo,Tokyo – Meguro,JP,35.6419,139.7145,https://www.robuchon.jp/shop-list/joelrobuchon,,michelin:2026:3,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,wikidata-name,exact
 kabi,Kabi,Tokyo – Meguro,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 kappo-muroi,Kappo Muroi,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-khao,Khao,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-kibun,Kibun,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+khao,Khao,Tokyo – Chiyoda,JP,35.6769,139.7639,https://khao.tokyo/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+kibun,Kibun,Tokyo – Minato,JP,35.6769,139.7639,https://kibuntokyo.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 koshikiryori-koki,Koshikiryori Koki,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 kyobashi-tempura-fukamachi,Kyobashi Tempura Fukamachi,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-l-affinage,L'Affinage,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-l-argent,L'Argent,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-l-elan,L'Élan,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+l-affinage,L'Affinage,Tokyo – Chūō,JP,35.6769,139.7639,https://www.laffinage.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+l-argent,L'Argent,Tokyo – Chūō,JP,35.6769,139.7639,https://largent.tokyo/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+l-elan,L'Élan,Tokyo – Shibuya,JP,35.6769,139.7639,https://lelan.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 l-eterre,L'Éterre,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-la-gloire,La Gloire,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-la-paix-tokyo-chuo,La Paix,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+la-gloire,La Gloire,Tokyo – Minato,JP,35.6769,139.7639,https://www.la-gloire.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+la-paix-tokyo-chuo,La Paix,Tokyo – Chūō,JP,35.6769,139.7639,https://lapaix-m.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 lature,Lature,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-le-sputnik,Le Sputnik,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-les-saisons,Les Saisons,Tokyo – Chiyoda,JP,35.6723,139.7583,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,exact
+le-sputnik,Le Sputnik,Tokyo – Minato,JP,35.6769,139.7639,https://le-sputnik.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+les-saisons,Les Saisons,Tokyo – Chiyoda,JP,35.6723,139.7583,https://www.imperialhotel.co.jp/tokyo/restaurant/les-saisons,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,exact
 manoir,Manoir,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-metis-roppongi,Mētis Roppongi,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+metis-roppongi,Mētis Roppongi,Tokyo – Minato,JP,35.6769,139.7639,https://metis-roppongi.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 monolith,Monolith,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 mutsukari,Mutsukari,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 mrge,Mærge,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
@@ -4745,7 +4745,7 @@ nol,Nôl,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List o
 oku,Oku,Tokyo – Taito,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 oniku-karyu,Oniku Karyu,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 oryori-tsuji,Oryori Tsuji,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-piao-xiang,Piao-Xiang,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+piao-xiang,Piao-Xiang,Tokyo – Shibuya,JP,35.6769,139.7639,https://www.piao-xiang.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 primo-passo,PRIMO PASSO,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 prunier,Prunier,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 ren-mishina,Ren Mishina,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
@@ -4756,71 +4756,71 @@ seiju,Seiju,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:Lis
 series,Series,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sharikimon-onozawa,Sharikimon Onozawa,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 shigeyuki,Shigeyuki,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-shinois,ShinoiS,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+shinois,ShinoiS,Tokyo – Minato,JP,35.6769,139.7639,https://www.shinois.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 shokuzen-abe,Shokuzen Abe,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sincere,Sincère,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-sorahana,Sorahana,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+sorahana,Sorahana,Tokyo – Minato,JP,35.6769,139.7639,https://sorahana.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 sumibikappo-shirosaka,Sumibikappo Shirosaka,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushi-hashimoto,Sushi Hashimoto,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-sushi-ichijo,Sushi Ichijo,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+sushi-ichijo,Sushi Ichijo,Tokyo – Chūō,JP,35.6769,139.7639,https://sushi-ichijo.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 sushi-keita,Sushi Keita,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushi-kojima,Sushi Kojima,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-sushi-masashi,Sushi Masashi,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+sushi-masashi,Sushi Masashi,Tokyo – Minato,JP,35.6769,139.7639,https://sushimasashi.tokyo/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 sushi-matsuura,Sushi Matsuura,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushi-miura,Sushi Miura,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-sushi-oya,Sushi Oya,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+sushi-oya,Sushi Oya,Tokyo – Shinjuku,JP,35.6769,139.7639,https://sushioya.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 sushi-ryujiro,Sushi Ryujiro,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushi-tanaka,Sushi Tanaka,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushi-yuki,Sushi Yuki,Tokyo – Shibuya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 sushidokoro-kiraku,Sushidokoro Kiraku,Tokyo – Setagaya,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-takumi-tatsuhiro,Takumi Tatsuhiro,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+takumi-tatsuhiro,Takumi Tatsuhiro,Tokyo – Shinjuku,JP,35.6769,139.7639,https://www.takumi-tatsuhiro.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 tanimoto,Tanimoto,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 tempura-maehira,Tempura Maehira,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 tempura-miyashiro,Tempura Miyashiro,Tokyo – Meguro,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 tempura-yaguchi,Tempura Yaguchi,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-ten-masa,Ten Masa,Tokyo – Meguro,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+ten-masa,Ten Masa,Tokyo – Meguro,JP,35.6769,139.7639,https://ten-masa.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 ten-yokota,Ten Yokota,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-tenoshima,Tenoshima,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+tenoshima,Tenoshima,Tokyo – Minato,JP,35.6769,139.7639,https://www.tenoshima.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 toki-tokyo-minato,Toki,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
 torakuro,Torakuro,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-tour-dargent-tokyo,Tour d’Argent Tokyo,Tokyo – Chiyoda,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+tour-dargent-tokyo,Tour d’Argent Tokyo,Tokyo – Chiyoda,JP,35.6769,139.7639,https://tourdargent.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 towa,Towa,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-trois-visages,Trois Visages,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-ubuka,Ubuka,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+trois-visages,Trois Visages,Tokyo – Chūō,JP,35.6769,139.7639,https://www.troisvisages.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
+ubuka,Ubuka,Tokyo – Shinjuku,JP,35.6769,139.7639,https://ubuka.jp/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 yakitori-takahashi,Yakitori Takahashi,Tokyo – Chūō,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-yakumo-uezu,Yakumo Uezu,Tokyo – Meguro,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+yakumo-uezu,Yakumo Uezu,Tokyo – Meguro,JP,35.6769,139.7639,https://www.yakumo-uezu.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 yama,Yama,Tokyo – Minato,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
-yotsuya-minemura,Yotsuya Minemura,Tokyo – Shinjuku,JP,35.6769,139.7639,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,,city
+yotsuya-minemura,Yotsuya Minemura,Tokyo – Shinjuku,JP,35.6769,139.7639,https://yotsuya-minemura.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Tokyo@1389062729,reviewed,city
 don-alfonso-1890-toronto-downtown,Don Alfonso 1890,Toronto – Downtown,CA,43.6411,-79.3756,https://www.donalfonsotoronto.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in Toronto@1387162711,wikidata-name,exact
 fauna,Fauna,Istanbul – Ataşehir,TR,40.9844,29.1099,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Turkey@1389494357,,exact
 firik,Firik,Gaziantep,TR,37.0628,37.3793,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Turkey@1389494357,,city
-kontuar-pera,Kontuar Pera,Istanbul – Beyoğlu,TR,41.0064,28.9759,,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Turkey@1389494357,,city
+kontuar-pera,Kontuar Pera,Istanbul – Beyoğlu,TR,41.0064,28.9759,https://kontuarpera.com/,,michelin:2027:1,wikipedia:List of Michelin-starred restaurants in Turkey@1389494357,reviewed,city
 bresca,Bresca,DC – Logan Circle,US,38.9161,-77.0322,https://www.brescadc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 causa,Causa,DC – Shaw,US,38.9066,-77.0248,https://www.causadc.com,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",osm,exact
 the-dabney,The Dabney,DC – Shaw,US,38.9065,-77.0248,https://thedabney.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 el-cielo-dc-union-market,El Cielo,DC – Union Market,US,38.9091,-76.9994,https://elcielorestaurant.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 fiola,Fiola,DC – Penn Quarter,US,38.8938,-77.0205,http://www.fioladc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
-imperfecto-the-chef-s-table,Imperfecto: The Chef's Table,DC – West End,US,38.8938,-76.988,,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",,city
+imperfecto-the-chef-s-table,Imperfecto: The Chef's Table,DC – West End,US,38.8938,-76.988,https://www.imperfectodc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",reviewed,city
 inn-at-little-washington,Inn at Little Washington,Virginia – Rappahannock County,US,38.7135,-78.1595,http://www.theinnatlittlewashington.com/,,michelin:2026:2,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 jont,Jônt,DC – Logan Circle,US,38.916,-77.0315,https://www.jontdc.com/,,michelin:2026:2,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 little-pearl,Little Pearl,DC – Capitol Hill,US,38.8834,-76.9936,https://www.littlepearldc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",osm,exact
 masseria,Masseria,DC – Union Market,US,38.9099,-76.9992,https://www.masseria-dc.com,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
 mita-dc-shaw,Mita,DC – Shaw,US,38.9176,-77.0231,https://www.mitadc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",osm,exact
 minibar,minibar,DC – Penn Quarter,US,38.8964,-77.0236,https://www.minibarbyjoseandres.com/,,michelin:2026:2,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
-omakase-at-barracks-row,Omakase at Barracks Row,DC – Capitol Hill,US,38.8938,-76.988,,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",,city
+omakase-at-barracks-row,Omakase at Barracks Row,DC – Capitol Hill,US,38.8938,-76.988,https://www.omakasebarracksrow.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",reviewed,city
 oyster-oyster,Oyster Oyster,DC – Shaw,US,38.9095,-77.0231,https://www.oysteroysterdc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
-pineapple-pearls,Pineapple & Pearls,DC – Capitol Hill,US,38.8807,-76.9953,,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",,exact
-rania,Rania,DC – Penn Quarter,US,38.8938,-76.988,,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",,city
+pineapple-pearls,Pineapple & Pearls,DC – Capitol Hill,US,38.8807,-76.9953,https://www.pineappleandpearls.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",reviewed,exact
+rania,Rania,DC – Penn Quarter,US,38.8938,-76.988,https://www.raniadc.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",reviewed,city
 rooster-owl,Rooster & Owl,DC – Columbia Heights,US,38.9209,-77.0321,https://www.roosterowl.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",wikidata-name,exact
-sushi-nakazawa-dc-federal-triangle,Sushi Nakazawa,DC – Federal Triangle,US,38.8938,-76.988,,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",,city
-uberto-restaurant,Uberto Restaurant,Georgia – Gay,US,32.3294,-83.1137,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the American South@1392740574,,city
+sushi-nakazawa-dc-federal-triangle,Sushi Nakazawa,DC – Federal Triangle,US,38.8938,-76.988,https://www.sushinakazawa.com/,,michelin:2026:1,"wikipedia:List of Michelin-starred restaurants in Washington, D.C.@1391579131",reviewed,city
+uberto-restaurant,Uberto Restaurant,Georgia – Gay,US,32.3294,-83.1137,https://www.ubertorestaurant.com/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the American South@1392740574,reviewed,city
 l-atelier-de-joel-robuchon-nevada-las-vegas,L'Atelier de Joël Robuchon,Nevada – Las Vegas,US,36.1026,-115.1696,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the American Southwest@1372514520,,exact
 restaurant-guy-savoy,Restaurant Guy Savoy,Nevada – Las Vegas,US,36.1152,-115.175,https://www.caesars.com/caesars-palace/restaurants/guy-savoy,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the American Southwest@1372514520,wikidata-name,exact
 reason,Reason,Prague,CZ,50.0884,14.4337,https://www.reasonrestaurant.cz/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Czech Republic@1386845527,wikidata-name,exact
 salabka,Salabka,Prague,CZ,50.1208,14.4099,https://salabka.cz/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Czech Republic@1386845527,wikidata-name,exact
 taro,Taro,Prague,CZ,50.0815,14.4167,https://www.taro.cz/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Czech Republic@1386845527,osm,exact
-zlata-praha,Zlata Praha,Prague,CZ,50.0915,14.4185,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Czech Republic@1386845527,,exact
-nami-formerly-noble-kitchen,Nami (formerly Noble Kitchen),Cromvoirt,NL,51.6605,5.233,,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,,city
+zlata-praha,Zlata Praha,Prague,CZ,50.0915,14.4185,https://www.zlatapraharestaurant.cz/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Czech Republic@1386845527,reviewed,exact
+nami-formerly-noble-kitchen,Nami (formerly Noble Kitchen),Cromvoirt,NL,51.6605,5.233,https://www.noblekitchen.nl/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,reviewed,city
 nassau,Nassau,Groningen,NL,53.2209,6.5691,https://prinsenhof.nl/nl/restaurants/restaurant-nassau/,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,osm,exact
 le-epifaan,Le Epifaan,Veeningen,NL,52.6524,6.3458,https://leepifaan.com,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,osm,exact
 wild-atelier,Wild Atelier,Hoog Soeren,NL,52.2332,5.8783,https://www.echoput.nl/gastronomie/wild-atelier,,michelin:2026:1,wikipedia:List of Michelin-starred restaurants in the Netherlands@1381420671,osm,exact

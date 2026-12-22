@@ -1,0 +1,5 @@
+start: https://www.robuchon.jp/topics/27586.html
+steps:
+- follow:
+    href_matches: d45fc5d7835f5a9c7791c1964ec541ee\.pdf
+content: pdf
