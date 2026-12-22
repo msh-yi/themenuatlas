@@ -1,0 +1,5 @@
+start: https://www.1224restaurantcortina.it/
+steps:
+- follow:
+    href_matches: menu\-inverno\-2026_27\-ita\-\-\-website\-\-\-1224\-restaurant\-cortina\.pdf
+content: pdf

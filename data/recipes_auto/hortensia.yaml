@@ -1,0 +1,5 @@
+start: https://www.hortensiatokyo.com/
+steps:
+- follow:
+    href_matches: food\.pdf
+content: pdf

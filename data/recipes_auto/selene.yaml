@@ -1,0 +1,5 @@
+start: https://selene.gr/
+steps:
+- follow:
+    href_matches: sel26_dinnermenus\-202606\-halfmoon\.pdf
+content: pdf

@@ -1,0 +1,5 @@
+start: https://restaurant-create.nl/menu/
+steps:
+- follow:
+    href_matches: Menukaart\-EN\-JAN27\.pdf
+content: pdf

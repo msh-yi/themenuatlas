@@ -1,0 +1,5 @@
+start: https://botrinissantorini.com/
+steps:
+- follow:
+    href_matches: kat\-san26_botrinis\-dinner\-202605\.pdf
+content: pdf

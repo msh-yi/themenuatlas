@@ -1,0 +1,5 @@
+start: https://hotelremigio.com/
+steps:
+- follow:
+    href_matches: Remigio\-–\-Menus\-Navidad\-para\-llevar\-2026\.pdf
+content: pdf

@@ -1,0 +1,5 @@
+start: https://tourdargent.jp/menu/
+steps:
+- follow:
+    href_matches: dinner\-menu\.pdf
+content: pdf

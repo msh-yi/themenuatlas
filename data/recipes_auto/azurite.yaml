@@ -1,0 +1,5 @@
+start: https://restaurantazurite.nl
+steps:
+- follow:
+    href_matches: Wijnkaart\-Azurite\-\.pdf
+content: pdf

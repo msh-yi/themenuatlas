@@ -34,11 +34,18 @@ CourseKind = Literal["snack", "course", "dessert", "mignardise", "drink", "other
 MAX_DISH_INGREDIENTS = 15
 
 
+def _drop_nul(v):
+    """Some PDFs' text carries NUL characters, which Postgres refuses to store."""
+    return v.replace("\x00", "") if isinstance(v, str) else v
+
+
 class ComponentOut(BaseModel):
     raw_term: str = Field(min_length=1, max_length=200)  # as written on the menu
     name: str | None = Field(None, max_length=120)  # canonical English ingredient name
     role: Role | None = None
     preparations: list[str] = Field(default_factory=list)  # e.g. grilled, fermented, cured
+
+    _nul = field_validator("raw_term", "name", mode="before")(_drop_nul)
 
     @field_validator("name")
     @classmethod
@@ -56,6 +63,8 @@ class CourseOut(BaseModel):
     raw_text: str  # private: never displayed or logged
     kind: CourseKind | None = None
     components: list[ComponentOut] = Field(default_factory=list)
+
+    _nul = field_validator("raw_text", mode="before")(_drop_nul)
 
 
 class ExtractedMenu(BaseModel):

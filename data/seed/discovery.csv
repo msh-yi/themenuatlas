@@ -2,6 +2,7 @@ slug,status,score,kind,menu_url,stored,note,checked
 100-200-kitchen,no_menu_found,0,,https://www.100200.kitchen/,,chrome: 0 menu-like links; 9 more tried,2026-10-18
 11-woodfire,menu_found,65,pdf,https://11woodfire.com/wp-content/uploads/2026/01/MAIN-MENU-11-WOODFIRE-v9-jan.pdf,1,,2026-10-18
 114-faubourg,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
+1224-restaurant-cortina,menu_found,13,pdf,https://www.1224restaurantcortina.it/media/attachments/2026/12/03/menu-inverno-2026_27-ita---website---1224-restaurant-cortina.pdf,1,,2026-12-22
 1741,menu_found,12,html,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,1,,2026-10-15
 1789,menu_maybe,8,pdf,https://www.traube-tonbach.de/assets/local/media/brand/PDFs/Speisekarte1789.pdf,1,,2026-10-20
 180-by-matthias-diether,menu_found,21,html,https://www.180degrees.ee/menu,1,,2026-10-20
@@ -23,6 +24,7 @@ slug,status,score,kind,menu_url,stored,note,checked
 7132-silver,no_menu_found,0,,https://7132.com/en/7132-diverse-dining-vals/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 80-20,menu_found,18,pdf,https://www.8020bkk.com/_files/ugd/a7e7ff_64c88a8b787f4bd7870cc8bc036c597d.pdf,1,,2026-10-20
 812otto-e-mezzo-bombana,no_menu_found,2,,https://www.ottoemezzobombana.com/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
+812otto-e-mezzo-bombana-galaxy-macau,no_menu_found,2,,https://www.ottoemezzobombana.com/,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 a-barra,menu_found,39,html,https://restauranteabarra.com/en/menus/restaurant/,1,,2026-10-18
 a-canto,no_menu_found,0,,https://www.a-canto.com/menu.html,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 a-casa-di-ma,bot_blocked,0,,,,captcha: https://www.acasadima.com/: HTTP 503,2026-10-15
@@ -43,6 +45,7 @@ abbruzzino-oltre,no_menu_found,0,,https://www.abbruzzinoltre.it/wp-content/uploa
 abcv,menu_found,78,html,https://www.abcv.nyc/menus,1,,2026-10-15
 abocar-due-cucine,menu_maybe,11,html,https://abocarduecucine.it/menu/,1,,2026-10-15
 abuqir,menu_maybe,7,html,https://abuqirseafood.zoyaf.com/menu.html,1,,2026-10-15
+abysse,no_menu_found,0,,https://www.abysse.jp/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 acca,no_menu_found,0,,https://www.akaiwa-acca.com/メニュー,,chrome: 1 menu-like links; 8 more tried,2026-10-18
 accents-table-bourse,no_menu_found,0,,https://accents-restaurant.com/pages/les-menus,,chrome: 1 menu-like links; 11 more tried,2026-10-18
 accra-express-restaurant,bot_blocked,0,,,,cloudflare: https://accraexpressny.com/: HTTP 403,2026-10-15
@@ -115,10 +118,12 @@ alcalde,no_menu_found,0,,https://alcalde.com.mx/,,chrome: 0 menu-like links; 13 
 alchemilla,menu_found,28,pdf,https://www.alchemillarestaurant.uk/wp-content/uploads/2026/06/7-regular-PDF.pdf,1,,2026-10-15
 alchemille,menu_found,12,html,https://www.alchemille.alsace/restaurant-kaysersberg/,,chrome: store failed: ValueError,2026-10-18
 alchemist,no_menu_found,0,,https://alchemist.dk/holistic-cuisine/,,chrome: 1 menu-like links; 8 more tried,2026-10-18
+alchimiste,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-12-22
 alcove,robots,0,,,,robots.txt disallows the home page,2026-10-20
 aldehyde,no_menu_found,0,,https://aldehyde.paris/menus,,chrome: 1 menu-like links; 6 more tried,2026-10-18
 aleia,menu_maybe,5,html,https://www.aleiarestaurant.com/en/menu-degustacion,,chrome: store failed: ValueError,2026-10-18
 alejandro-serrano,no_menu_found,0,,https://serranoalejandro.es/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
+aleria,menu_maybe,5,pdf,https://aleria.gr/wp-content/uploads/2026/08/GR-9.6.pdf,1,chrome: found via a PDF in the page source,2026-12-22
 alevante,menu_found,18,html,https://alevanteangelleon.com/menu-en/grand-menu-alevante/,1,,2026-10-18
 alex-dilling-at-hotel-cafe-royal,no_menu_found,1,,https://www.hotelcaferoyal.com/,,chrome: 0 menu-like links; 14 more tried,2026-10-18
 alexis-baudin,menu_maybe,9,pdf,https://alexisbaudin.fr/wp-content/uploads/2025/01/Menu-Saint-valentin-2025.pdf,1,,2026-10-15
@@ -129,6 +134,7 @@ alinea,no_menu_found,0,,https://www.alinearestaurant.com/,,chrome: 0 menu-like l
 alkimia,menu_maybe,5,html,https://alkimia.cat,1,,2026-10-15
 all-enoteca,menu_maybe,6,pdf,https://www.davidepalluda.it/wp-content/uploads/2026/09/Menu-settembre-2026.pdf,1,,2026-10-20
 all-oro,menu_found,34,html,https://www.ristorantealloro.it/menu/?lang=en,1,,2026-10-15
+all-well,menu_found,60,html,https://www.allwellchicago.com/menus,1,,2026-12-22
 alla-prima,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 allen,no_menu_found,0,,https://restaurantallen.com/menu,,chrome: 1 menu-like links; 9 more tried,2026-10-18
 alleno-parisau-pavillon-ledoyen,menu_maybe,5,html,https://www.yannick-alleno.com/en,,chrome: store failed: ValueError,2026-10-18
@@ -160,6 +166,7 @@ am-par-alexandre-mazzia,menu_found,14,html,https://www.alexandre-mazzia.com/cust
 ama,no_menu_found,1,,https://www.amatolosa.com/,,chrome: 1 menu-like links; 13 more tried,2026-10-20
 amador,menu_maybe,7,html,https://restaurant-amador.com/menue/,1,,2026-10-15
 amalia,no_menu_found,0,,https://amaliarestaurant.com/,,chrome: 1 menu-like links; 9 more tried,2026-10-18
+amano,menu_found,20,html,https://amanoristorante.it/menu-degustazione/,1,,2026-12-22
 amarone,menu_maybe,11,html,https://www.restaurantamarone.nl/,1,,2026-10-15
 amaya,menu_found,38,html,https://www.amaya.biz/menu/,1,,2026-10-15
 amaze,no_menu_found,0,,https://www.amaze598.com/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
@@ -168,6 +175,8 @@ amber,no_menu_found,4,,https://www.mandarinoriental.com/en/hong-kong/the-landmar
 ambivium,menu_found,34,html,https://www.restauranteambivium.com/en/menu-degustacion-eng/,1,,2026-10-15
 ambre-ciel,no_menu_found,0,,http://www.ambreciel.cn/index/menu.html,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 ambroisie,menu_found,21,html,https://www.ambroisie-paris.com/,1,,2026-10-15
+ambroisie-isere-saint-didier-d,no_menu_found,0,,https://restaurant-ambroisie.com/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
+ambrozijn,menu_found,19,pdf,https://cdn.prod.website-files.com/68de8a8907024ae7f5a7a3be/6b196da2571da10a61ecba5f_FRANS%20091226.pdf,1,,2026-12-22
 amefu,no_menu_found,0,,https://www.amefu.jp/cuisine.html,,chrome: 1 menu-like links; 8 more tried,2026-10-18
 amelia-by-paulo-airaudo,no_menu_found,1,,https://pauloairaudo.com/journal/amelia-one-step-forward,,chrome: 3 menu-like links; 15 more tried,2026-10-18
 amicis,menu_found,23,pdf,https://www.restaurant-amicis.fr/media/original/691611102a37a/menu_bistrot_amicis_fr.pdf,1,,2026-10-15
@@ -190,6 +199,7 @@ angle,menu_found,43,html,https://anglebarcelona.com/en/cuisine/,1,,2026-10-18
 angler,menu_found,36,html,https://anglerrestaurants.com/menu/dinner,1,,2026-10-15
 angler-islington,menu_found,31,pdf,https://bunny-wp-pullzone-npaiocqbzr.b-cdn.net/wp-content/uploads/sites/4/2025/09/SIGNATURE-MENU-SEP-26.pdf,1,,2026-10-15
 anglothai,menu_found,27,html,https://anglothai.co.uk/menus/,1,,2026-10-15
+anhelo,menu_found,46,pdf,https://www.anhelorestaurant.com/_files/ugd/3ad46a_f0f09339392649a79500ecf878cb90dd.pdf,1,,2026-12-22
 aniar,menu_found,32,html,https://www.aniarrestaurant.ie/menu,,chrome: store failed: ValueError,2026-10-18
 anima,menu_maybe,6,html,https://www.restaurant-anima.de/,1,,2026-10-15
 anima-milan-municipio-9,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
@@ -216,13 +226,16 @@ aoki,no_menu_found,1,,https://www.aoki-osaka.co.jp/,,chrome: 0 menu-like links; 
 apdikt,no_menu_found,0,,https://www.restaurantapdikt.lu/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
 apicius,menu_found,25,html,https://apicius-clermont.com/fr/cartes-et-menus.html,1,,2026-10-15
 apicius-castricum,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
+apicius-paris-8th-elysee,menu_found,31,pdf,https://restaurant-apicius.com/wp-content/uploads/2026/10/22102026-CARTE-SITE-FINAL-5.pdf,1,,2026-12-22
 aponiente,no_menu_found,2,,https://www.aponiente.com/wp-content/uploads/2026/06/APONIENTE-MENU-2026-ENG.pdf,,chrome: 1 menu-like links; 13 more tried,2026-10-18
 apostelstube,menu_maybe,11,pdf,https://www.hotelelephant.com/redakteure/user_upload/website/apostelstube/Menue_Apostelstube_deutsch_ab_01.10.26.pdf,1,,2026-10-15
+apotheose,no_menu_found,0,,https://www.apotheose.jp/,,chrome: 0 menu-like links; 7 more tried,2026-12-22
 apron,menu_found,27,html,https://www.restaurant-apron.at/en/menu,1,,2026-10-18
 aptos,no_menu_found,0,,https://restaurantaptos.com/pages/aptos,,chrome: 1 menu-like links; 9 more tried,2026-10-18
 aqua-crua,menu_found,28,pdf,https://www.aquacrua.it/wp-content/uploads/2026/10/MENU-SITO-VITTORIO-10.10.pdf,1,,2026-10-15
 aquavit,menu_found,31,pdf,https://theaquavitrestaurants.online/wp-content/uploads/2023/03/80-menu-2023.pdf,1,,2026-10-18
 aquavit-manhattan-midtown-ea,menu_found,41,pdf,http://www.aquavit.org/s/DR-Lunch-101526-fmrl.pdf,1,,2026-10-15
+aquiara,no_menu_found,0,,https://annuahotels.com/es/hoteles-boutique-menorca/morvedra-nou/aquiara-de-jose-maria-borras,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 ar-men-du,menu_found,13,html,https://www.men-du.com/le-restaurant/menus-et-cartes/,1,,2026-10-15
 arabelle-meirlaen,menu_maybe,8,html,https://www.arabelle.be/cuisine-intuitive/,1,,2026-10-15
 araf,no_menu_found,0,,https://arafistanbul.com/menu,,chrome: 1 menu-like links; 6 more tried,2026-10-18
@@ -254,6 +267,7 @@ arpege,hand_recipe,,,,,,
 arrea,no_menu_found,2,,https://arrea.eus/,,chrome: 0 menu-like links; 9 more tried,2026-10-18
 arrels,no_menu_found,4,,https://www.restaurantarrels.com/en/menus/,,chrome: 1 menu-like links; 11 more tried,2026-10-18
 artest-chefs-table,menu_found,13,html,https://chefs-table.ru/en/menu,,chrome: store failed: ValueError,2026-10-18
+arthur,menu_found,22,pdf,https://www.eatwitharthur.com/s/FOOD-MENU-FALL-OCT-2026-46.pdf,1,,2026-12-22
 artichoke,menu_found,32,html,https://www.artichokerestaurant.co.uk/our-menus/tasting-menu/,1,,2026-10-15
 artis,no_menu_found,0,,https://www.restaurant-artis.at/menue.php,,chrome: 2 menu-like links; 8 more tried,2026-10-18
 arvi,menu_found,20,html,https://restaurantarvi.ca/menu,,chrome: store failed: ValueError,2026-10-18
@@ -349,7 +363,9 @@ aura,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript;
 aureole,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 auro,menu_found,24,html,https://www.auronapavalley.com/menus/,1,,2026-10-18
 aurora-at-ila,menu_found,15,html,https://auroraadl.com.au/,,chrome: store failed: ValueError,2026-10-18
+ausias,no_menu_found,0,,https://ausiasrestaurant.com/menus/,,chrome: 1 menu-like links; 11 more tried,2026-12-22
 austria-stuben,no_menu_found,0,,https://austria-bellevue.com/,,chrome: 0 menu-like links; 11 more tried,2026-10-18
+autem,no_menu_found,4,,https://autem-milano.com/en/menu/,,chrome: 1 menu-like links; 9 more tried,2026-12-22
 automne,no_menu_found,0,,https://www.automne-akishige.com/wp-admin/nav-menus.php?action=locations,,chrome: 2 menu-like links; 6 more tried,2026-10-18
 aux-pesked,menu_found,14,html,https://www.auxpesked.com/les-menus/,1,,2026-10-15
 aux-petits-oignons,menu_found,23,html,https://www.auxpetitsoignons.be/la-carte,,chrome: store failed: ValueError,2026-10-18
@@ -364,6 +380,7 @@ avery,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript
 ayalga,bot_blocked,0,,,,captcha: https://www.ayalgavillarosario.com/: HTTP 405,2026-10-18
 ayanokoji-karatsu,no_menu_found,0,,http://www.karatu.jp/menu/index.html,,chrome: 1 menu-like links; 9 more tried,2026-10-18
 azafran,no_menu_found,0,,https://azafranresto.com/en/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
+azurite,menu_maybe,7,pdf,https://restaurantazurite.nl/wp-content/uploads/2026/11/Wijnkaart-Azurite-.pdf,1,,2026-12-22
 azurmendi,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
 baan-tepa,menu_maybe,8,html,https://baantepabkk.com/,1,,2026-10-15
 baba,no_menu_found,1,,https://baba.wroclaw.pl/wp-content/uploads/2026/09/BABA-JEDZENIE-PL-09.2026-1.pdf,,chrome: 1 menu-like links; 6 more tried,2026-10-18
@@ -414,6 +431,7 @@ beefbar,no_menu_found,1,,https://beefbar.com/,,chrome: 0 menu-like links; 15 mor
 behind,menu_found,15,html,https://behindthiswall.com/zine/2016/6/2/summer-menu,,chrome: store failed: ValueError,2026-10-18
 beige,menu_found,32,pdf,https://beige-tokyo.com/assets/carte_lunch_261008.pdf,1,,2026-10-15
 belcanto,menu_found,48,pdf,https://www.belcanto.pt/carta/Belcanto_Menu_QRCode.pdf?v=102026,1,,2026-10-15
+belen,no_menu_found,1,,https://restaurantbelen.com/,,chrome: 0 menu-like links; 6 more tried,2026-12-22
 bell-s,menu_found,51,html,https://www.bellsrestaurant.com/menu-text,1,,2026-10-15
 belle-de-mars,no_menu_found,1,,https://belledemars.fr/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
 bellefeuille,no_menu_found,0,,https://www.saint-james-paris.com/fr/bellefeuille.html,,chrome: 0 menu-like links; 12 more tried,2026-10-20
@@ -431,6 +449,7 @@ bernard,no_menu_found,0,,https://bernard-2009425.amebaownd.com/pages/2666682/pag
 berton,menu_found,39,html,https://ristoranteberton.com/en/the-menu/,1,,2026-10-15
 bessem,no_menu_found,2,,https://www.bessem-restaurant.com/en/menu/,,chrome: 1 menu-like links; 15 more tried,2026-10-18
 beta-kl,no_menu_found,0,,https://www.betakl.com/menu,,chrome: 1 menu-like links; 6 more tried,2026-10-18
+bevir-by-lopesan,no_menu_found,0,,https://www.lopesan.com/es/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 bi-ble,no_menu_found,2,,https://bi-ble.jp/ecole/,,chrome: 1 menu-like links; 14 more tried,2026-10-18
 bi-braud,menu_maybe,9,pdf,http://bebrout.com/assets/img/speisekarte/Menu.pdf,1,,2026-10-15
 bicena,no_menu_found,0,,https://www.bicena.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
@@ -492,6 +511,7 @@ boskinac,menu_maybe,5,html,https://www.boskinac.com/menu-en,1,,2026-10-15
 bosq,menu_found,37,html,https://www.bosqaspen.com/menus,1,,2026-10-15
 botanic,bot_blocked,0,,,,cloudflare: https://restaurantbotanic.com.au/: HTTP 403,2026-10-15
 botrini-s,menu_maybe,7,html,https://botrinis.com/our-philosophy/,,chrome: store failed: ValueError,2026-10-18
+botrini-s-santorini,menu_found,13,pdf,https://botrinissantorini.com/media/8debd97edc30638/kat-san26_botrinis-dinner-202605.pdf,1,,2026-12-22
 bottiglieria-1881,menu_found,30,html,https://1881.com.pl/en/our-menu/,1,,2026-10-15
 bouchon,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 bougainville,no_menu_found,1,,https://www.restaurantbougainville.com/nl/menu,,chrome: 1 menu-like links; 15 more tried,2026-10-18
@@ -503,6 +523,7 @@ bracali,no_menu_found,0,,,,chrome: home page has almost no text without JavaScri
 braidwoods,bot_blocked,0,,,,cloudflare challenge page,2026-10-15
 brass-boer-thuis,no_menu_found,0,,https://www.brassboer.com/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
 brat,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
+bresca,no_menu_found,0,,https://www.brescadc.com/menus/,,chrome: 2 menu-like links; 7 more tried,2026-12-22
 bretelli,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 bricole,menu_maybe,6,html,https://www.bricole.de/,1,,2026-10-15
 bricole-okayama,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 10 more tried,2026-10-18
@@ -512,9 +533,12 @@ briketenia,no_menu_found,2,,https://www.briketenia.com/fr/,,chrome: 0 menu-like 
 brindillas,menu_found,14,html,https://www.brindillas.com/eng/tasting-menu,1,,2026-10-15
 broadmoar,menu_maybe,11,pdf,https://restaurant-broadmoar.com/wp-content/uploads/2026/10/broadmoar_oktober2026.pdf,,chrome: store failed: ValueError,2026-10-18
 brooklands,bot_blocked,0,,,,cloudflare: https://www.brooklandslondon.com/: HTTP 403,2026-10-18
+bros,no_menu_found,0,,https://www.brosworld.it/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 brothers,menu_found,16,html,https://www.brothers-munich.com/en/tasting-menue/,,chrome: store failed: ValueError,2026-10-18
 bruderherz-fine-dine,no_menu_found,2,,https://www.bruderherzfinedine.at/en/menu/,,chrome: 1 menu-like links; 11 more tried,2026-10-18
+brula,no_menu_found,0,,https://www.ibizagranhotel.com/habitaciones,,chrome: 3 menu-like links; 15 more tried,2026-12-22
 bruno,menu_maybe,7,html,https://www.restaurantbruno.com/menus,1,,2026-10-15
+bruno-oteiza,no_menu_found,0,,https://www.brunooteiza.com/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 brust-oder-keule-bok,menu_found,19,pdf,https://www.brustoderkeule.de/_cache/downloads/516-fd859b4666/cms/downloads/Menuvorlage-SepOkt2026.pdf,1,,2026-10-15
 brut,no_menu_found,0,,https://www.brutodenver.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-18
 brut172,menu_maybe,5,html,https://brut172.com/menu,1,,2026-10-15
@@ -542,6 +566,7 @@ cail-bruich,menu_found,29,pdf,https://www.cailbruich.co.uk/s/Sample-Dinner-Menu-
 caino,menu_found,35,html,https://dacaino.it/menu-ristorante-caino/,1,,2026-10-17
 cal,no_menu_found,0,,https://sitiolaestocada.com/restaurante/,,chrome: 0 menu-like links; 12 more tried,2026-10-20
 cal-paradis,no_menu_found,2,,https://www.calparadis.es/,,chrome: 0 menu-like links; 10 more tried,2026-10-18
+calena,menu_found,14,html,https://www.calenarestaurante.com/,1,,2026-12-22
 calice,menu_maybe,5,html,https://restaurantcalice.fr/,1,,2026-10-15
 californios,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 calla-s,menu_found,35,pdf,https://www.restaurantcallas.nl/s/MENU-AllurePrestige26online-versie.pdf,1,,2026-10-15
@@ -552,7 +577,9 @@ campo-del-drago,menu_found,31,pdf,https://picasso.rosewoodhotelgroup.com/asset/9
 campton-place,no_menu_found,0,,https://www.tajcamptonplace.com/restaurants-san-francisco-ca,,chrome: 2 menu-like links; 12 more tried,2026-10-18
 can-bosch,menu_found,43,html,https://canbosch.com/en/menus/,1,,2026-10-15
 can-jubany,menu_found,25,html,https://canjubany.com/es/carta/,,chrome: store failed: ValueError,2026-10-18
+can-simoneta-gastronomic,menu_found,27,pdf,https://cansimoneta-api.b-cdn.net/multimedia/pdfs/CS_CENA-ES-2026.pdf,1,,2026-12-22
 canabota,no_menu_found,2,,https://canabota.es/en/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
+candlelight,no_menu_found,0,,https://www.lagavina.com/,,chrome: 0 menu-like links; 15 more tried,2026-12-22
 candlenut,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
 canfranc-express,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 cannavacciuolo-bistrot,menu_found,34,html,https://www.cannavacciuolobistrot.it/en/turin/menu/,1,,2026-10-15
@@ -596,6 +623,8 @@ casa-mono,menu_found,43,html,https://www.casamononyc.com/menus/,1,,2026-10-18
 casa-nova,menu_maybe,6,html,https://casanovarest.com/en/menus,1,,2026-10-18
 casa-pepa,no_menu_found,1,,https://capepa.es/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 casa-perbellini-12-apostoli,menu_found,42,html,https://www.casaperbellini.com/en/tasting-experiences/,1,,2026-10-15
+casa-rapisarda,menu_found,15,html,https://www.ristorantecasarapisarda.it/menu/,1,,2026-12-22
+casa-romano,menu_found,18,html,https://casaromanoristorante.it/menu-alla-carta/,1,,2026-12-22
 casa-ruben,no_menu_found,0,,https://restauranteordesa.es/menu-restaurante/,,chrome: 1 menu-like links; 10 more tried,2026-10-18
 casa-sgarra,menu_found,21,pdf,https://casasgarra.it/wp-content/uploads/2026/09/menu_autunno_2026.pdf,1,,2026-10-15
 casa-vigil,no_menu_found,0,,https://universovigil.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-20
@@ -609,6 +638,7 @@ castell-peralada,menu_maybe,5,html,https://www.castellperaladarestaurant.com/en,
 castello-di-fighine,menu_maybe,6,html,https://www.fighine.it/,1,,2026-10-18
 castor,menu_found,30,html,https://cas-tor.be/en/menu,1,,2026-10-15
 cauponor,robots,0,,,,robots.txt disallows the home page,2026-10-17
+causa,menu_found,43,html,https://www.causadc.com/menus/amazonia-dinner,1,,2026-12-22
 cavallino,failed,0,,,,FetchError: https://www.ferrari.com/it-IT/ristorante-cavallino/restaurant: HTTP 403,2026-10-20
 caviar-russe,menu_found,35,html,https://caviarrusse.com/pages/new-york-tasting-menu,1,,2026-10-15
 cebo,menu_found,20,html,https://www.cebomadrid.com/en/menus,1,,2026-10-15
@@ -638,6 +668,7 @@ chambers,menu_found,29,html,https://www.chambers.nyc/menu-dropdown,1,,2026-10-15
 chapeau,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-10-18
 chapter-one,menu_found,118,html,https://chapteronerestaurant.co.uk/menus,1,,2026-10-18
 chapter-one-dublin,menu_found,23,html,https://chapteronerestaurant.com/lunch-menu/,1,,2026-10-15
+charleston,menu_found,17,html,https://casacharleston.net/charleston-restaurant-menu/,1,,2026-12-22
 chateau-attisholz-le-feu,no_menu_found,0,,https://www.attisholz.ch/,,chrome: 0 menu-like links; 15 more tried,2026-10-18
 chateau-blanchard,menu_found,16,html,"https://www.hotel-chateau-blanchard.com/menus-et-cartes-chazelles-sur-lyon,menu-carte-blanche,493",,chrome: store failed: ValueError,2026-10-18
 chateau-d-adomenil,no_menu_found,0,,https://adomenil.com/fr/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
@@ -670,6 +701,7 @@ chihana,no_menu_found,2,,https://www.kyotochihana.com/foods/,,chrome: 4 menu-lik
 chim-by-chef-noom,bot_blocked,0,,,,cloudflare: https://chimdining.com/: HTTP 403,2026-10-15
 chim-by-siam-wisdom,menu_found,15,html,https://www.chimbysiamwisdombkk.com/menu,1,,2026-10-18
 chimikepp,menu_found,14,html,https://www.chimikepphotel.com/menu-specialite,1,,2026-10-18
+china-house,menu_maybe,5,html,https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-china-house-by-chef-fei,1,,2026-12-22
 china-tang,bot_blocked,0,,,,cloudflare: https://chinatang.com/: HTTP 403,2026-10-18
 chiron,menu_maybe,11,pdf,https://restaurantechiron.com/wp-content/uploads/2026/09/TAJO-NUEVO.pdf,1,,2026-10-15
 chishuru,menu_found,20,pdf,https://www.chishuru.com/menus/Chishuru lunch menu.pdf,1,,2026-10-15
@@ -677,6 +709,7 @@ chispa-bistro,menu_found,12,html,https://chispabistro.com/home-3/,,chrome: store
 choco,menu_maybe,7,html,https://restaurantechoco.com/menu/,1,,2026-10-15
 choko-ona,menu_found,14,pdf,https://choko-ona.fr/wp-content/uploads/2026/09/CHOKO-ONA-MENU-RESTAURANT-SEPT2.pdf,1,,2026-10-15
 chongqing-lao-zao,no_menu_found,1,,https://www.chongqinglaozao.com/,,chrome: 1 menu-like links; 4 more tried,2026-10-18
+choux,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-12-22
 christian-friends,menu_maybe,7,html,https://christianandfriends.de/dinner/,1,,2026-10-15
 christian-s-restaurant,no_menu_found,0,,https://christians-restaurant.de/,,chrome: 0 menu-like links; 11 more tried,2026-10-18
 christophe,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
@@ -708,6 +741,7 @@ cob,no_menu_found,3,,https://cob.si/,,chrome: 0 menu-like links; 7 more tried,20
 cobo-evolucion,menu_found,34,pdf,https://coboestratos.com/menus/Cobo-Estratos-La-Carta-EN.pdf,1,,2026-10-20
 cocina-consuelo,menu_maybe,10,html,https://www.cocinaconsuelonyc.com/food,1,,2026-10-15
 cocina-de-autor-los-cabos,menu_maybe,9,pdf,https://assets.milestoneinternet.com/grand-velas-parent/los-cabos/website-assets/pdf/gvlc-de-gv-bebidas-todo-incluido-2.pdf,1,,2026-10-15
+cocina-de-autor-riviera-maya,menu_maybe,5,html,https://rivieramaya.grandvelas.com/dining,1,,2026-12-22
 cocina-hermanos-torres,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-18
 cocinandos,menu_found,21,html,https://www.cocinandos.com/menus/,1,,2026-10-15
 coco-dining,no_menu_found,0,,https://cocosgn.com/coco-dining,,chrome: 1 menu-like links; 11 more tried,2026-10-18
@@ -749,6 +783,7 @@ cortile-spirito-santo,menu_found,52,pdf,https://www.cortilespiritosanto.com/wp2/
 corton,no_menu_found,0,,https://www.cortonnyc.com/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
 costes,bot_blocked,0,,,,cloudflare: https://www.costesrestaurant.hu/: HTTP 403,2026-10-18
 costes-downtown,menu_found,31,html,https://www.costesrestaurant.hu/menu/,,chrome: store failed: ValueError,2026-10-18
+cote,menu_found,68,html,https://www.cotekoreansteakhouse.com/miamidinnermenu,1,,2026-12-22
 cote-by-mauro-colagreco,bot_blocked,0,,,,cloudflare: https://capellahotels.com/en/capella-bangkok/dining/cote-by-mauro-colagreco: HTTP 403,2026-10-18
 cote-cuisine,menu_found,16,pdf,https://www.lannroz.fr/documents/menucarte-aout-1.pdf,1,,2026-10-20
 cote-d-or,no_menu_found,3,,http://www.restaurant-cotedor.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
@@ -762,6 +797,8 @@ couvert-couvert,menu_found,13,html,https://couvertcouvert.be/en/menu,1,,2026-10-
 cracco-in-galleria,menu_found,14,pdf,https://www.ristorantecracco.it/wp-content/uploads/2026/08/Menu-ita-lug-26.pdf,1,,2026-10-15
 cracco-portofino,menu_found,37,pdf,https://www.craccoportofino.it/wp-content/uploads/2026/10/Off-Menu-oct-SS26.pdf,1,,2026-10-16
 craft-omakase,no_menu_found,0,,https://craftomakase.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-18
+craftale,no_menu_found,0,,https://craftale-nakameguro.jp/,,chrome: 0 menu-like links; 6 more tried,2026-12-22
+create,menu_found,37,pdf,https://restaurant-create.nl/wp-content/uploads/2026/12/Menukaart-EN-JAN27.pdf,1,,2026-12-22
 credo,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 creepies,no_menu_found,0,,https://www.creepieschicago.com/s/81526-lunch-pdf.pdf,,chrome: 4 menu-like links; 8 more tried,2026-10-18
 crescent,robots,0,,,,robots.txt disallows the home page,2026-10-16
@@ -779,6 +816,7 @@ culler-de-pau,no_menu_found,0,,,,chrome: home page has almost no text without Ja
 cura,menu_maybe,9,html,https://www.fourseasons.com/lisbon/dining/restaurants/cura/,1,,2026-10-18
 cut-by-wolfgang-puck,menu_found,53,pdf,https://wolfgangpuck.com/wp-content/uploads/2025/02/CUT-BH_PDRmenu-2.20.2025.pdf,1,,2026-10-20
 cut-bywolfgang-puck,menu_maybe,5,html,https://wolfgangpuck.com/about-us/,,chrome: store failed: ValueError,2026-10-18
+cynthia,no_menu_found,0,,https://cynthianyc.com/menu,,chrome: 1 menu-like links; 8 more tried,2026-12-22
 cyril-attrazic,no_menu_found,0,,https://cyrilattrazic.fr/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
 cyrus,menu_found,41,html,https://apps.cyrusrestaurant.com/menu,1,,2026-10-16
 d-eugenie-a-emilie,menu_found,13,html,https://eugenie-emilie.be/en-images,,chrome: store failed: ValueError,2026-10-18
@@ -828,6 +866,7 @@ de-boerderij,no_menu_found,0,,https://www.kinderdagopvangdeboerderij.nl/,,chrome
 de-bokkedoorns,menu_maybe,11,html,https://www.bokkedoorns.nl/menukaart/,1,,2026-10-15
 de-bokkepruik,bot_blocked,0,,,,cloudflare challenge page,2026-10-15
 de-burgemeester,menu_maybe,6,html,https://www.deburgemeester.nl/menu/,1,,2026-10-15
+de-cuijt,menu_maybe,8,pdf,https://www.restaurant-decuijt.nl/wp-content/uploads/2026/10/RDC-4032-Celebration-Menukaart-EN-OKT-V2-web.pdf,1,,2026-12-22
 de-echoput,menu_maybe,11,html,https://www.echoput.nl/gastronomie/grand-bistro-echo,,chrome: store failed: ValueError,2026-10-18
 de-engel,no_menu_found,1,,https://polooth.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
 de-fuik,no_menu_found,0,,https://defuik.nl/en-us,,chrome: 0 menu-like links; 12 more tried,2026-10-18
@@ -911,6 +950,7 @@ dining-room-at-the-goring,menu_found,31,pdf,https://www.thegoring.com/media/w04j
 dinner-by-heston-blumenthal,no_menu_found,3,,https://www.mandarinoriental.com/en/london/hyde-park/dine,,chrome: 2 menu-like links; 15 more tried,2026-10-18
 dinner-by-heston-blumenthal-dubai,no_menu_found,3,,https://www.mandarinoriental.com/en/london/hyde-park/dine,,chrome: 2 menu-like links; 15 more tried,2026-10-18
 dins-santi-taura,no_menu_found,3,,https://regala.grupsantitaura.com/en/producto/tasting-menu-origens/,,chrome: 4 menu-like links; 15 more tried,2026-10-18
+direkte,no_menu_found,0,,https://www.direkte.cat/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 dirt-candy,menu_found,46,html,https://www.dirtcandynyc.com/dinner-menu,1,,2026-10-15
 disfrutar,hand_recipe,,,,,,
 dissapore-di-andrea-catalano,menu_found,55,pdf,https://www.dissapore.eu/online/wp-content/uploads/2026/05/menu_ENG_maggio_2026.pdf,1,,2026-10-18
@@ -929,9 +969,9 @@ dolomieu,robots,0,,,,robots.txt disallows the home page,2026-10-20
 domestic,menu_maybe,8,html,https://restaurantdomestic.dk/aften/,1,,2026-10-15
 dominique-bouchet,menu_found,12,pdf,https://www.dominique-bouchet.jp/site/wp-content/uploads/2026/07/Menu-Simon-Bize.pdf,1,,2026-10-18
 domne,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
-don-alfonso-1890,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 11 more tried,2026-10-18
 don-alfonso-1890-san-barbato,no_menu_found,0,,https://sanbarbatoresort.com/home/food-court/,,chrome: 3 menu-like links; 15 more tried,2026-10-18
 don-alfonso-1890-sant-agata-sui-due-g,no_menu_found,0,,https://www.donalfonso.com/,,chrome: 0 menu-like links; 13 more tried,2026-10-18
+don-alfonso-1890-toronto-downtown,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 12 more tried,2026-12-22
 don-geppi,no_menu_found,1,,https://www.dongeppi.com/en/,,chrome: 1 menu-like links; 15 more tried,2026-10-18
 don-julio,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 don-peppe,menu_found,20,html,https://www.donpeppeny.com/menu,1,,2026-10-15
@@ -951,6 +991,7 @@ duddell-s,menu_found,48,pdf,https://cdn.shopify.com/s/files/1/0597/3475/3365/fil
 due-camini,menu_found,34,html,https://ristoranteduecamini.it/en/menu-eng/,1,,2026-10-18
 due-colombe,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
 duende,menu_found,59,pdf,https://hapi.mmcreation.com/hapidam/c4397247-14a6-401b-b51f-5084e2356224/DUENDE-Menu.pdf.pdf?size=,1,,2026-10-15
+duet-by-david-toutain,menu_found,28,pdf,https://mds-assets.marriott.com/cms-platform-for-marriott/bkkrb-duet-by-david-toutain/pdf/a-la-carte-menu-261201.pdf,1,,2026-12-22
 duinrand,no_menu_found,0,,https://www.duinranddrunen.nl/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
 dukagjini-burek,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-18
 dunderry-lodge,no_menu_found,0,,https://dunderrylodge.ie/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
@@ -967,6 +1008,7 @@ ebbe,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript;
 ebullition,menu_found,12,html,http://resto.ebullition.free.fr/Menu%20du%20Soir.htm,1,,2026-10-15
 ecco-st-moritz,menu_maybe,9,pdf,https://giardinohotels.ch/wp-content/uploads/2025/02/Ecco-St-Moritz-Menu-DE.pdf,1,,2026-10-18
 eckert,no_menu_found,0,,https://www.eckert-grenzach.de/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
+eclectic,no_menu_found,1,,https://www.eclecticrestaurante.com/menu-degustacion/gmx-niv59.htm,,chrome: 3 menu-like links; 15 more tried,2026-12-22
 ed-em,menu_maybe,11,pdf,https://restaurant-edem.com/media/original/carte-26-02-26.pdf,1,,2026-10-18
 eden,menu_found,36,pdf,https://restaurant-eden.nl/wp-content/uploads/2026/10/Selection-menu.pdf,1,,2026-10-18
 edition-koji-shimomura,menu_found,13,html,https://www.koji-shimomura.jp/en/gallary,,chrome: store failed: ValueError,2026-10-18
@@ -984,7 +1026,9 @@ ekstedt,no_menu_found,0,,https://ekstedt.nu/menu/,,chrome: 2 menu-like links; 10
 el-bohio,menu_found,15,html,https://www.elbohio.net/menu/,1,,2026-10-15
 el-celler-de-can-roca,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-10-18
 el-chato,no_menu_found,0,,https://www.elchato.co/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
+el-choko-de-remigio,menu_maybe,10,pdf,https://hotelremigio.com/wp-content/uploads/Remigio-–-Menus-Navidad-para-llevar-2026.pdf,1,,2026-12-22
 el-cielo,menu_found,47,html,https://elcielo.com.co/washington/elbistro-menu/,1,,2026-10-15
+el-cielo-dc-union-market,menu_found,47,html,https://elcielo.com.co/washington/elbistro-menu/,1,,2026-12-22
 el-corral-del-indianu,menu_found,12,html,https://elcorraldelindianu.com/carta/menus-degustacion/,1,,2026-10-15
 el-doncel,no_menu_found,4,,https://eldoncel.com/en/restaurant/experience/essence-and-flavor-menu,,chrome: 2 menu-like links; 13 more tried,2026-10-18
 el-ermitano,bot_blocked,0,,,,cloudflare challenge page,2026-10-15
@@ -992,12 +1036,14 @@ el-ideas,menu_maybe,9,html,https://www.elideas.com/menu-1,,chrome: store failed:
 el-invernadero,menu_maybe,6,html,https://elinvernaderorestaurante.com/blog/what-is-vegetable-fine-dining/,,chrome: store failed: ValueError,2026-10-18
 el-molin,no_menu_found,0,,https://alessandrogilmozzi.eu/wp-content/uploads/2026/05/EL-MOLIN-BUSINESS-MENU-estate-2026-combinato.pdf,,chrome: 1 menu-like links; 12 more tried,2026-10-20
 el-molino-de-alcuneza,menu_maybe,9,html,https://www.molinodealcuneza.com/que-menus-se-adaptan-mejor-a-almuerzos-de-trabajo-sin-sacrificar-calidad/,,chrome: store failed: ValueError,2026-10-18
+el-pellizco,menu_found,19,html,https://elpellizco.es/menu-costa-calma/,1,,2026-12-22
 el-poblet,robots,0,,,,robots.txt disallows the home page,2026-10-15
 el-portal-de-echaurren,menu_maybe,8,html,https://echaurren.com/a-casa/carta/,,chrome: store failed: ValueError,2026-10-18
 el-retiro,menu_found,14,html,https://www.elretirollanes.es/le-bistro/,,chrome: store failed: ValueError,2026-10-18
 el-rincon-de-juan-carlos,menu_found,26,html,https://elrincondejuancarlos.com/en/the-menu/,1,,2026-10-15
 el-serbal,menu_found,29,html,https://elserbal.com/en/a-la-carte/,1,,2026-10-15
 el-taller-seve-diaz,robots,0,,,,robots.txt disallows the home page,2026-10-16
+el-terrat,menu_found,42,html,https://elterratrestaurant.com/en/menu-en/,1,,2026-12-22
 el-xato,menu_found,21,html,https://elxato.com/menu-especial-a-4-manos-el-xato-vs-gras-to-bar/,,chrome: store failed: ValueError,2026-10-18
 elementi,menu_found,27,html,https://www.elementifinedining.it/en/menu/,,chrome: store failed: ValueError,2026-10-18
 elements,menu_found,20,html,https://www.restaurant-elements.de,1,,2026-10-15
@@ -1079,9 +1125,12 @@ essential-by-christophe,menu_found,55,html,https://www.essentialbychristophe.com
 essigbratlein,no_menu_found,0,,https://essigbraetlein.de/,,chrome: 0 menu-like links; 12 more tried,2026-10-20
 esslokal,menu_maybe,7,html,https://esslokal.com/speisekarte/,1,,2026-10-15
 esszimmer,menu_found,31,html,https://www.esszimmer.com/,1,,2026-10-16
+esszimmer-everyone-s-darling,menu_maybe,5,html,https://everybodysdarling.at/esszimmer/,1,chrome: found via the site's navigation,2026-12-22
 esszimmer-im-oberschwabischen-hof,no_menu_found,0,,https://www.oberschwaebischer-hof.de/announcements/14,,chrome: 1 menu-like links; 14 more tried,2026-10-20
 est,menu_found,15,html,https://www.restaurant-est.be/menu,1,,2026-10-15
+est-tokyo-chiyoda,menu_found,13,html,https://www.fourseasons.com/otemachi/dining/,1,,2026-12-22
 estela,menu_found,40,pdf,https://cdn.shopify.com/s/files/1/0635/9990/2978/files/Estela_Dinner_09.14.26.pdf?v=1789424149,1,,2026-10-17
+estragon,no_menu_found,1,,https://estragonibiza.com/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 estro,menu_found,15,pdf,https://www.estro.hk/menus/Festive_Menu_04122024.pdf,,chrome: store failed: ValueError,2026-10-18
 etcha,menu_found,13,html,https://etchabkk.com/,1,,2026-10-18
 eter,no_menu_found,0,,https://eterrestaurant.com/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
@@ -1098,6 +1147,7 @@ ever,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript;
 everest,menu_found,43,html,https://www.everestrestaurant.com/menu/dinner/,1,,2026-10-16
 evett,no_menu_found,4,,https://www.restaurantevett.com/_files/ugd/612e5b_0a7e399deb9841159f401df0e1707f14.pdf,,chrome: 1 menu-like links; 9 more tried,2026-10-18
 evvai,menu_maybe,8,pdf,https://www.evvai.com.br/_files/ugd/74e638_892acbf48f6846388c51577efe4c2486.pdf,1,,2026-10-17
+ewig,no_menu_found,1,,https://ewig-tokyo.com/menu,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 excelsior,robots,0,,,,robots.txt disallows the home page,2026-10-18
 expendio-de-maiz,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-18
 eyval,menu_found,46,html,https://www.eyvalnyc.com/eat,,chrome: store failed: ValueError,2026-10-18
@@ -1116,6 +1166,7 @@ fani,menu_found,24,html,https://fani.lu/en/menu-1193/,1,,2026-10-16
 farala,menu_maybe,9,html,https://restaurantefarala.com/,1,,2026-10-16
 fario,no_menu_found,1,,https://www.farioceret.fr/o/menu/,,chrome: 1 menu-like links; 15 more tried,2026-10-18
 farmhouse-inn-restaurant,menu_found,30,html,https://www.farmhouseinn.com/the-restaurant.htm,,chrome: store failed: ValueError,2026-10-18
+faro,menu_found,19,html,https://faro.shiseido.co.jp/our-story/,1,,2026-12-22
 faventia,menu_found,14,html,https://www.terre-blanche.com/landing-1/lebanese-evening-inauguration-authentic-cuisine-terre-blanche-hotel-5,1,chrome: found via the sitemap,2026-10-20
 favorite-restaurant,menu_found,12,pdf,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,,chrome: store failed: ValueError,2026-10-18
 feitoria,no_menu_found,0,,https://www.restaurantefeitoria.com/PT/menu-semente-andre-cruz/,,chrome: 3 menu-like links; 12 more tried,2026-10-18
@@ -1137,6 +1188,7 @@ fifty-two,menu_found,27,html,https://www.telegraph.co.uk/food-and-drink/features
 fine-fleur,menu_found,25,html,https://www.restaurantfinefleur.be/en/menu,,chrome: store failed: ValueError,2026-10-18
 finestra,menu_found,50,pdf,https://finestra-d-amore.fr/wp-content/uploads/2026/09/Finestra-Carte-A5-AUTOMNE-2026_BILINGUE.pdf,1,,2026-10-18
 finnjavel-salonki,no_menu_found,0,,https://finnjavel.fi/,,chrome: 0 menu-like links; 15 more tried,2026-10-18
+fiola,menu_found,57,html,https://www.fioladc.com/menu,1,,2026-12-22
 fitzgerald,no_menu_found,1,,https://latinburgerpr.com/menu/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
 five-fields,no_menu_found,0,,https://www.fivefieldsrestaurant.com/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
 five-foot-road,menu_found,14,pdf,https://static.mgm.mo/restaurant-menu/cotai/aji/Aji-Set-Menu.pdf,1,,2026-10-18
@@ -1147,6 +1199,7 @@ fleur-de-pave,menu_maybe,6,html,https://fleurdepave.com/en/blog/yashamitas-farm,
 fleur-de-sel,menu_found,14,html,https://sapat.rs/winery/?lang=en,,chrome: store failed: ValueError,2026-10-18
 flocons-de-sel,menu_maybe,11,pdf,https://www.floconsdesel.com/media/original/636a23f854d81/carte-menu-ete-2026-prix.pdf,,chrome: store failed: ValueError,2026-10-18
 flore,no_menu_found,1,,https://restaurantflore.com/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
+flores-raras,no_menu_found,0,,https://floresraras.com/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 florilege,no_menu_found,0,,https://www.aoyama-florilege.jp/,,chrome: 0 menu-like links; 6 more tried,2026-10-18
 fogony,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 foliage,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-10-18
@@ -1190,6 +1243,7 @@ fujin-tree-songshan,menu_maybe,8,html,https://www.fujintreeshop.com/,1,,2026-10-
 fujiya-1935,no_menu_found,0,,https://fujiya1935-osaka.com/maindish/,,chrome: 1 menu-like links; 11 more tried,2026-10-18
 fumoto,menu_maybe,5,html,https://fumoto-hakodate.jp/cuisine-2/,1,,2026-10-18
 furano-hotel-restaurant,no_menu_found,0,,https://furanohotel.co.jp/dining/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
+fushikino,menu_found,14,html,https://fushikino.com/menu,1,,2026-12-22
 fusion19,no_menu_found,0,,https://fusion19.com/menu-degustacion/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 fyn,menu_found,17,html,https://www.fynrestaurant.com/plant-based-dinner-menu,1,,2026-10-15
 fzn-by-bjorn-frantzen,menu_maybe,10,html,https://www.frantzengroup.com/restaurants/astoria/,,chrome: store failed: ValueError,2026-10-18
@@ -1226,6 +1280,7 @@ gaya,menu_found,28,pdf,https://cdn.shopify.com/s/files/1/0675/4595/6656/files/ca
 gaytan,menu_found,41,html,https://chefjavieraranda.com/en/javier-aranda-menu,1,,2026-10-15
 geiger-alm,menu_maybe,11,pdf,https://www.geigeralm.at/wp-content/uploads/2026/09/Geiger-Alm-Menue.pdf,1,,2026-10-15
 gellius,bot_blocked,0,,,,cloudflare: https://www.ristorantegellius.it/: HTTP 403,2026-10-16
+gem,menu_found,31,html,https://restaurantgem.com/menu/,1,,2026-12-22
 gen,menu_maybe,10,html,https://www.gentaiwan.com/en/menu,1,chrome: found via the sitemap,2026-10-20
 genieerei-am-markt-steiermark-t-dinner-by-alexander-posch,no_menu_found,0,,https://www.geniessereiammarkt.at/steiermarktdinner,,chrome: 2 menu-like links; 9 more tried,2026-10-18
 gensai,robots,0,,,,robots.txt disallows the home page,2026-10-17
@@ -1248,6 +1303,7 @@ ginko,menu_maybe,5,html,https://www.ginkorestaurant.fr/copie-de-acces-et-contact
 ginza-fukuju,no_menu_found,0,,https://ginza-fukuju.com/menu,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 ginza-ichigo,no_menu_found,1,,http://ginza-asobi.info/tag/kaiseki/,,chrome: 15 menu-like links; 12 more tried,2026-10-18
 ginza-koju,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 11 more tried,2026-10-18
+ginza-kousui,no_menu_found,0,,https://ginza-kousui.jp/menu/,,chrome: 1 menu-like links; 8 more tried,2026-12-22
 ginza-okuda,menu_found,19,html,https://www.ginzaokuda.com/en/news-e/,,chrome: store failed: ValueError,2026-10-18
 ginza-toyoda,no_menu_found,3,,https://www.ginza-toyoda.com/introduction.php,,chrome: 1 menu-like links; 6 more tried,2026-10-18
 gion-fukushi,no_menu_found,3,,https://gion-fukushi.com/menu,,chrome: 1 menu-like links; 12 more tried,2026-10-18
@@ -1315,6 +1371,7 @@ grundler-s-gourmet-stuberl,menu_maybe,7,pdf,https://www.kulinarikhotel-alpin.at/
 grunewald-chef-s-table,menu_found,28,pdf,http://gct.lu/wp-content/uploads/2026/10/Menu-15-GCT-EN-WEB.pdf,1,,2026-10-20
 guat-z-essen,menu_maybe,11,html,https://guatzessen.at/gerichte,,chrome: store failed: ValueError,2026-10-18
 gucci-osteria-da-massimo-bottura,menu_found,22,html,https://www.gucciosteria.com/en/florence/giardino/menu/light-lunch-dinner/,1,,2026-10-16
+gucci-osteria-da-massimo-bottura-tokyo,menu_found,35,html,https://www.gucciosteria.com/en/tokyo/menu/tasting-menu-winter-2026/,1,,2026-12-22
 guido,menu_found,14,pdf,https://www.ristoranteguido.it/wp-content/uploads/2026/07/menu-guido-agosto-2026.pdf,1,,2026-10-18
 guidoristorante,menu_found,12,html,https://www.guidoristorante.it/menu/,1,,2026-10-18
 guillou-campagne,menu_maybe,5,html,https://www.guilloucampagne.lu/les-menus,1,,2026-10-16
@@ -1330,7 +1387,9 @@ haili,no_menu_found,2,,https://hai-li.tw/,,chrome: 0 menu-like links; 7 more tri
 hainan-chicken-house,robots,0,,,,robots.txt disallows the home page,2026-10-15
 hajime,no_menu_found,0,,https://www.hajime-artistes.com/en/6-gastronomies/restaurant/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 hakkasan-abu-dhabi,menu_maybe,7,html,https://hakkasangroup.com/the-philosophy-behind-hakkasans-modern-cantonese-cuisine/,1,,2026-10-15
+hakkasan-dubai,menu_maybe,8,html,https://www.atlantis.com/dubai/atlantis-the-palm/dining/saffron,1,chrome: found via the sitemap,2026-12-22
 hakuba,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-20
+hakunei,no_menu_found,0,,https://hakunei.com/,,chrome: 0 menu-like links; 6 more tried,2026-12-22
 hakusi,no_menu_found,0,,https://hakusi.kr/,,chrome: 0 menu-like links; 9 more tried,2026-10-18
 hakuun,no_menu_found,0,,https://nihonryori-hakuun.com/oryouri/,,chrome: 1 menu-like links; 7 more tried,2026-10-18
 halbedel-s-gasthaus,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 8 more tried,2026-10-18
@@ -1407,6 +1466,7 @@ hide,menu_found,25,pdf,https://hide.co.uk/wp-content/uploads/2026/09/CHRISTMAS-M
 hide-and-fox,menu_found,48,html,https://hideandfox.co.uk/food-saltwood-hythe-restaurant/,1,,2026-10-15
 hiden,no_menu_found,0,,https://hidenmiami.com/the-menu/,,chrome: 1 menu-like links; 11 more tried,2026-10-18
 higashiazabu-amamoto,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 8 more tried,2026-10-18
+higashiyama-muku,no_menu_found,0,,https://higashiyama-muku.jp/news/83/,,chrome: 1 menu-like links; 10 more tried,2026-12-22
 higashiyama-ogata,no_menu_found,0,,https://shinsho-an.com/restaurant/,,chrome: 0 menu-like links; 13 more tried,2026-10-20
 higashiyama-tsukasa,no_menu_found,1,,https://higashiyama-tsukasa-kyoto.com/menu.html,,chrome: 1 menu-like links; 13 more tried,2026-10-20
 higashiyama-yoshihisa,no_menu_found,1,,https://www.higashiyama-yosihisa.com/,,chrome: 1 menu-like links; 5 more tried,2026-10-18
@@ -1442,6 +1502,7 @@ honke-tankuma-honten,menu_found,23,html,https://tankuma.jp/menu/,1,,2026-10-16
 hoogan-et-beaufort,menu_found,53,html,https://www.hooganetbeaufort.com/en/menu,1,,2026-10-18
 hop-lee,menu_maybe,7,html,https://www.hopleekitchen.com/1qxaj85h/hop-lee-kitchen-brooklyn-11222/menu,,chrome: store failed: ValueError,2026-10-18
 horikane,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-10-18
+hortensia,menu_found,19,pdf,https://www.hortensiatokyo.com/menu/food.pdf,1,,2026-12-22
 horto,menu_found,20,html,https://hortorestaurant.com/en/esperienze/pranzo,,chrome: store failed: ValueError,2026-10-18
 horvath,menu_maybe,6,html,https://restaurant-horvath.de/dinner-beverages,1,,2026-10-15
 hoseki,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
@@ -1471,6 +1532,7 @@ hyle,no_menu_found,0,,https://www.hyleristorante.it/filosofia-di-menu,,chrome: 1
 hyotei,menu_maybe,10,html,http://hyotei.co.jp/en/,1,,2026-10-15
 hytra,menu_found,25,html,https://hytra.gr/,1,,2026-10-16
 i-castagni,menu_found,30,pdf,https://www.ristoranteicastagni.com/wp-content/uploads/2026/08/menu_2026_10_07.pdf,1,,2026-10-15
+i-cavallini,no_menu_found,0,,https://www.icavallinibk.com/,,chrome: 0 menu-like links; 7 more tried,2026-12-22
 i-due-sud,no_menu_found,1,,https://www.iduesud.ch/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
 i-m-teppanyaki-wine,no_menu_found,1,,http://www.imteppanyaki.com/,,chrome: 4 menu-like links; 9 more tried,2026-10-20
 i-portici,no_menu_found,2,,https://www.iporticihotel.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
@@ -1537,6 +1599,7 @@ il-visibilio,menu_found,22,html,https://www.fontanellestate.com/en/blog/raw-seaf
 im-schiffchen,menu_maybe,11,html,https://im-schiffchen.de/jean-claude-bourgueil/,,chrome: store failed: ValueError,2026-10-18
 ima,no_menu_found,0,,https://ima.restaurant/,,chrome: 1 menu-like links; 7 more tried,2026-10-18
 imago,menu_found,12,pdf,https://www.imagorestaurant.it/wp-content/uploads/2026/03/Menu-Imago-15-ITA_.pdf,1,,2026-10-16
+imperfecto-the-chef-s-table,menu_found,87,html,https://www.sevenreasonsgroup.com/saga/menus,1,,2026-12-22
 imperial-treasure,menu_found,69,pdf,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,1,,2026-10-20
 imperial-treasure-fine-chinese-cuisine,bot_blocked,0,,,,cloudflare: https://www.imperialtreasure.com/: HTTP 403,2026-10-15
 imperial-treasure-fine-chinese-cuisine-tsim-sha-tsui,menu_found,56,pdf,https://www.imperialtreasure.com/resources/ck/files/2026/FC_MBS_Main%20Menu_300726_updated_web.pdf,1,,2026-10-20
@@ -1558,6 +1621,7 @@ ineffable,menu_maybe,7,pdf,https://restaurant-ineffable.fr/media/original/menu-d
 ineo,menu_found,19,pdf,https://www.ineorestaurant.com/wp-content/uploads/2026/10/Anantara_Palazzo_Naiadi_Rome_Hotel_Ineo_Restaurant_Autumn_Menu_26_EN-1.pdf,,chrome: store failed: ValueError,2026-10-18
 inita,no_menu_found,0,,https://www.inita.tw/file/menu,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 inkiostro,menu_found,15,pdf,https://www.ristoranteinkiostro.it/_files/ugd/9d6faf_73144c77b50f4a8599bf85023a487cba.pdf,1,,2026-10-18
+inn-at-little-washington,menu_found,48,html,https://www.theinnatlittlewashington.com/michelin-starred-dining-room,1,chrome: found via the sitemap,2026-12-22
 innesto,menu_maybe,5,html,https://www.innesto.be/afhaalmenu-kerst/,1,,2026-10-18
 intense,menu_found,14,html,https://www.restaurant-inten.se/menue/,1,,2026-10-15
 inter-scaldes,menu_maybe,6,html,https://www.interscaldes.nl/,1,,2026-10-15
@@ -1566,6 +1630,7 @@ interlude,menu_found,25,html,https://www.restaurant-interlude.co.uk/menu,1,,2026
 interstellar-bbq,menu_found,28,html,https://www.theinterstellarbbq.com/menu,1,,2026-10-15
 intuition,no_menu_found,1,,https://www.restaurant-intuition.fr/,,chrome: 1 menu-like links; 6 more tried,2026-10-18
 ion-harbour,no_menu_found,0,,https://www.iniala.com/iniala-valletta/dining/brought-to-you,,chrome: 1 menu-like links; 12 more tried,2026-10-18
+ippei-hanten,no_menu_found,1,,https://ippei-hanten.com/,,chrome: 0 menu-like links; 8 more tried,2026-12-22
 iris,menu_found,45,html,https://irisristorante.it/en/menu/tasting-menus/,1,,2026-10-18
 irma-la-douce,menu_found,34,html,https://www.irmaladouce.de/speisekarte,1,,2026-10-15
 irori,menu_maybe,9,html,https://irori.restaurant/menue/menuekarte/,,chrome: store failed: ValueError,2026-10-18
@@ -1599,8 +1664,10 @@ jan,menu_maybe,9,html,https://janonline.com/restaurantjan/,1,,2026-10-15
 jan-munich-maxvorstadt,no_menu_found,0,,https://jan-hartwig.com/en/menu/,,chrome: 1 menu-like links; 11 more tried,2026-10-18
 jano-bistro,no_menu_found,2,,https://www.janobistro.co.nz/,,chrome: 1 menu-like links; 6 more tried,2026-10-18
 jante,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-10-18
+jaras,menu_maybe,5,html,https://phuket.intercontinental.com/dining/jaras,1,,2026-12-22
 jardin-des-sens,menu_found,45,pdf,https://www.hotel-richerdebelleval.com/wp-content/uploads/2025/08/jds-carte-menu.pdf,1,,2026-10-20
 jatak,menu_found,14,html,https://www.jatakcph.com/solar-menu,1,,2026-10-15
+jauregibarria,no_menu_found,0,,https://jauregibarria.com/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 jay-fai,no_menu_found,2,,https://raanjayfai.org/menu/,,chrome: 1 menu-like links; 7 more tried,2026-10-18
 jean,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 jean-claude-leclerc,menu_found,25,html,https://restaurant-jcl.com/carte/,1,,2026-10-20
@@ -1626,6 +1693,7 @@ jingji,menu_maybe,7,html,https://www.ritzcarlton.com/en/hotels/bahrz-the-ritz-ca
 jl-studio,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 joann,menu_found,12,pdf,https://restaurantjoann.nl/wp-content/uploads/2026/02/Culinary-extras.pdf,,chrome: store failed: ValueError,2026-10-18
 joel-robuchon,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
+joel-robuchon-tokyo,menu_maybe,11,pdf,https://www.robuchon.jp/wp-robuchon/wp-content/uploads/2026/10/d45fc5d7835f5a9c7791c1964ec541ee.pdf,1,,2026-12-22
 joelia,menu_maybe,11,html,https://www.joelia.eu/menu/,1,,2026-10-15
 johannesstube,menu_found,16,pdf,https://www.johannesstube.com/documents/menu_en.pdf,1,chrome: ,2026-10-20
 johanns,menu_found,15,pdf,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6ac633b4abebbd43c46fc70c_JOhanns_Mittag_Oktober_final.pdf,,chrome: store failed: ValueError,2026-10-18
@@ -1634,6 +1702,7 @@ john-s-house,bot_blocked,0,,,,chrome: cloudflare challenge page,2026-10-18
 joia,menu_found,31,html,https://joia.it/en/menu,1,,2026-10-15
 joji,no_menu_found,0,,https://www.jojiny.com/,,chrome: 0 menu-like links; 7 more tried,2026-10-18
 jola,menu_found,32,pdf,https://www.jola.wien/assets/files/menu.pdf,1,,2026-10-15
+jont,no_menu_found,3,,https://www.jontdc.com/menu/,,chrome: 1 menu-like links; 8 more tried,2026-12-22
 joo-ok,no_menu_found,3,,https://www.joo-ok.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
 jordnr,menu_found,24,html,https://restaurantjordnaer.dk/evening-menu/,1,,2026-10-15
 joro,menu_found,47,pdf,https://jororestaurant.co.uk/wp-content/uploads/2026/09/SAMPLE-MENU-TWO-SEPT-26.pdf,1,,2026-10-15
@@ -1680,6 +1749,7 @@ kamanza-nagashima,menu_maybe,11,html,https://www.kamanza.co.jp/en/menu/,,chrome:
 kamezi,menu_maybe,5,html,https://www.kamezi.restaurant/,1,,2026-10-16
 kamigatachuka-shintani,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 11 more tried,2026-10-18
 kamikaze,no_menu_found,0,,https://kamikazebarcelona.com/menu-matrix/,,chrome: 2 menu-like links; 11 more tried,2026-10-18
+kamin,menu_found,12,html,https://restaurantekamin.com/en/menus/,1,,2026-12-22
 kammer5,menu_found,12,html,https://www.kammer5.at/menue-k5/,1,,2026-10-16
 kamo,menu_maybe,9,html,https://www.restaurant-kamo.be/lunch/,1,,2026-10-15
 kanamean-nishitomiya,no_menu_found,3,,https://www.kanamean.co.jp/meal/index.html,,chrome: 1 menu-like links; 15 more tried,2026-10-18
@@ -1723,8 +1793,10 @@ kerfield-arms,menu_found,29,pdf,https://www.thekerfieldarms.co.uk/s/Sunday-Menu-
 kern,no_menu_found,1,,https://restaurant-kern.fr/menu/,,chrome: 1 menu-like links; 9 more tried,2026-10-18
 kesselhaus,menu_found,37,html,https://www.kesselhaus-os.de/en/menu/,1,,2026-10-15
 kettner-s-kamota,menu_found,46,pdf,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,1,,2026-10-15
+khao,no_menu_found,1,,https://khao.tokyo/en/menu/,,chrome: 1 menu-like links; 8 more tried,2026-12-22
 khao-kang,no_menu_found,0,,https://www.khaokangnyc.com/lander,,chrome: 0 menu-like links; 4 more tried,2026-10-18
 khue-s-kitchen,menu_found,28,html,https://www.khueskitchen.com/menu,1,,2026-10-15
+kibun,no_menu_found,0,,https://kibuntokyo.com/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 kigo,no_menu_found,1,,https://www.kigodubai.com/menus/,,chrome: 1 menu-like links; 8 more tried,2026-10-18
 kika,menu_found,49,html,https://kika.nz/wanaka-fine-dining-restaurant-menu/,1,,2026-10-15
 kikunoi-honten,menu_found,20,html,https://kikunoi.jp/cuisine/menu.html,1,,2026-10-15
@@ -1784,6 +1856,7 @@ kono,no_menu_found,1,,https://www.yakitorikono.com/,,chrome: 0 menu-like links; 
 konoha,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 konstantin-filippou,menu_found,33,html,https://konstantinfilippou.com/restaurant/dinner-2/,1,,2026-10-15
 kontrast,menu_found,13,html,https://www.restaurant-kontrast.no/our-approach,,chrome: store failed: ValueError,2026-10-18
+kontuar-pera,menu_maybe,6,pdf,https://kontuarpera.com/wp-content/uploads/2026/10/kontuar_menu_A4_tr_23102026.pdf,1,,2026-12-22
 korai-kitchen,menu_found,30,html,https://www.koraikitchen.com/menu,1,,2026-10-15
 korak,menu_maybe,7,html,https://www.korakwinery.com/restaurant/,,chrome: store failed: ValueError,2026-10-18
 koriander,no_menu_found,0,,http://www.dekoriander.nl/,,chrome: 0 menu-like links; 4 more tried,2026-10-18
@@ -1818,6 +1891,7 @@ l-a-jordan,menu_found,33,pdf,https://www.ketschauer-hof.com/wp-content/uploads/2
 l-abeille,menu_found,27,pdf,https://www.labeille.nyc/s/Menu-Signature-as-of-100926.pdf,1,,2026-10-15
 l-abysse-monte-carlo,menu_maybe,9,html,https://www.montecarlosbm.com/en/restaurant-monaco/le-train-bleu,,chrome: store failed: ValueError,2026-10-18
 l-abysseau-pavillon-ledoyen,menu_maybe,5,html,https://www.yannick-alleno.com/en/groupe-yannick-alleno/pavillon-ledoyen,1,chrome: found via the site's navigation,2026-10-20
+l-affinage,no_menu_found,0,,https://www.laffinage.jp/menu.html,,chrome: 1 menu-like links; 10 more tried,2026-12-22
 l-air-du-temps,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 12 more tried,2026-10-18
 l-alianca-d-angles,menu_found,52,pdf,https://www.alianca1919.com/wp-content/uploads/2026/09/MENUS-ALIANCA-ENGL-2026.pdf,1,,2026-10-15
 l-almandin,menu_maybe,7,html,https://www.almandin.fr/2026/03/20/menu-de-paques-2026/,1,,2026-10-18
@@ -1828,6 +1902,7 @@ l-anthocyane,menu_found,14,html,https://www.lanthocyane.com/,1,,2026-10-16
 l-antic-moli,no_menu_found,1,,https://www.restaurantlera.net/,,chrome: 0 menu-like links; 9 more tried,2026-10-18
 l-aparte,menu_found,18,pdf,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/menu-degustation.pdf,1,,2026-10-15
 l-archeste,no_menu_found,1,,https://www.archeste.fr/menus-carte/,,chrome: 1 menu-like links; 15 more tried,2026-10-18
+l-argent,no_menu_found,1,,https://largent.tokyo/menu/,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 l-argine-a-venco,menu_found,32,html,https://largineavenco.it/en/menu/,1,,2026-10-15
 l-arnsbourg,menu_found,13,pdf,https://www.arnsbourg.com/media/original/menu-automne-intuition-2026.pdf,,chrome: store failed: ValueError,2026-10-18
 l-aromate,no_menu_found,0,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
@@ -1859,6 +1934,7 @@ l-ecrin-de-yohann-chapuis,menu_found,45,html,https://www.restaurant-greuze.fr/en
 l-ecrivain,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 l-effervescence,robots,0,,,,robots.txt disallows the home page,2026-10-15
 l-ekrin,menu_found,44,html,https://www.lekaila.com/wp-content/themes/diadao-095-sdkcustom-lekaila/assets/vendor/pdfjs-6.3.289/web/viewer.html?file=https%3A%2F%2Fwww.lekaila.com%2Fwp-content%2Fuploads%2Fcarte-dejeuner-hiver-2025-2026-le-80.pdf,1,chrome: found via a PDF in the page source,2026-10-20
+l-elan,no_menu_found,2,,https://lelan.jp/,,chrome: 0 menu-like links; 11 more tried,2026-12-22
 l-embrun,menu_maybe,10,pdf,https://www.lembrunrestaurant.fr/images/images-embruns/pdf/OK_MENU_Octobre_2026.pdf,1,,2026-10-16
 l-emulsion,menu_maybe,11,html,https://www.lemulsion-restaurant.com/fr/carte-et-menus-lofieu/,1,,2026-10-15
 l-enfant-qui-reve,menu_maybe,8,html,https://lenfant-qui-reve.com/menus/index.html,1,,2026-10-16
@@ -1888,11 +1964,13 @@ l-opidom,menu_found,13,pdf,https://www.lopidom.fr/media/original/menu-reflet-sit
 l-or-bleu,no_menu_found,0,,https://tiara-miramar-beach-resort.com/wp-content/uploads/2026/02/Menu-LOr-Bleu-2026.pdf,,chrome: 1 menu-like links; 13 more tried,2026-10-20
 l-or-q-idee,menu_found,24,html,https://www.lorqidee.fr/carte,1,,2026-10-15
 l-orangerie,menu_found,19,html,https://lespresdeugenie.com/en/dining/healthy-slimming-cuisine/,1,,2026-10-20
+l-orangerie-paris-8th-elysee,menu_found,24,html,https://www.fourseasons.com/paris/dining/menus/lorangerie-nine-course-menu/,1,,2026-12-22
 l-orchidee,no_menu_found,0,,https://hotelrestaurant-lorchidee.fr/fr/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
 l-osier,menu_found,36,html,https://losier.shiseido.co.jp/e/cuisine/cate_menu/lunch/,1,,2026-10-15
 l-ostal,menu_found,19,html,https://lostal-restaurant.fr/menu/,1,,2026-10-15
 l-ours,menu_found,17,pdf,https://loursrestaurant.com/website/wp-content/uploads/2018-08-23-residences-decoration-n-143-2018-10000000054909256.pdf,,chrome: store failed: ValueError,2026-10-18
 l-oursin,menu_found,17,pdf,https://www.hotelbleucarry.com/download/menuoursin.pdf,1,,2026-10-20
+l-oursin-hotel-les-roches,no_menu_found,1,,https://www.hotellesroches.com/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 l-oustalet,menu_maybe,9,pdf,https://cdn.shopify.com/s/files/1/0270/7908/2095/files/Menu_Degustation_2026_FR.pdf?v=1789735923,1,,2026-10-15
 l-oustau-de-baumaniere,menu_found,12,html,https://www.baumaniere.com/gastronomie/loustau-de-baumaniere/,,chrome: store failed: ValueError,2026-10-18
 la-aquarela,menu_found,33,html,https://www.restaurantelaaquarela.com/menus/,1,,2026-10-16
@@ -1953,6 +2031,7 @@ la-fonda-xesc,no_menu_found,0,,https://www.fondaxesc.com/,,chrome: 0 menu-like l
 la-fourchette-des-ducs,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
 la-gaia,menu_found,48,pdf,https://lagaiaibiza.com/wp-content/uploads/2026/09/alacarteV4.pdf,1,,2026-10-18
 la-galinette,menu_maybe,9,html,https://www.restaurant-galinette.com/le-menu,1,,2026-10-15
+la-gloire,no_menu_found,1,,https://www.la-gloire.jp/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 la-grand-vigne,robots,0,,,,robots.txt disallows the home page,2026-10-18
 la-grande-cascade,menu_found,58,html,https://www.restaurantsparisiens.com/la-grande-cascade/menu/,1,,2026-10-15
 la-grange-d-hamois,menu_maybe,5,html,https://www.lagrangedhamois.be/menu/,,chrome: store failed: ValueError,2026-10-19
@@ -1961,10 +2040,12 @@ la-grappe-d-or,menu_maybe,10,html,https://lagrappedor.com/menu-unique/,1,,2026-1
 la-grenouillere,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 la-huchette,no_menu_found,2,,https://www.hotel-lahuchette.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 la-licorne-royale,robots,0,,,,robots.txt disallows the home page,2026-10-16
+la-limonaia,menu_found,48,html,https://ristorantelimonaia.com/the-kitchen-menu/,1,,2026-12-22
 la-lobita,bot_blocked,0,,,,cloudflare: https://www.lalobita.es/: HTTP 403,2026-10-16
 la-locanda-del-borgo,menu_found,15,pdf,https://www.aquapetra.com/wp-content/uploads/2026/10/web-LOCANDA-_ITAENG_autunno26.pdf,1,chrome: found via a PDF in the page source,2026-10-20
 la-madeleine,no_menu_found,1,,https://www.restaurant-lamadeleine.fr/,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 la-madia,menu_maybe,7,html,https://ristorantelamadia.it/il-menu/,1,,2026-10-18
+la-magnolia,no_menu_found,0,,https://www.lamagnoliaristorante.com/,,chrome: 0 menu-like links; 8 more tried,2026-12-22
 la-maison-1888,menu_found,19,pdf,https://www.danang.intercontinental.com/wp-content/uploads/2026/09/Limited-Edition-Gourmand-Menu.pdf,1,,2026-10-20
 la-maison-dans-le-parc,menu_found,13,pdf,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/4mains_davidcastagnet.pdf,1,,2026-10-15
 la-maison-de-pierre,no_menu_found,0,,https://www.lamaisondepierre.fr/,,chrome: 0 menu-like links; 9 more tried,2026-10-19
@@ -1976,6 +2057,7 @@ la-marine,no_menu_found,1,,https://www.alexandrecouillon.com/fr/,,chrome: 0 menu
 la-merise,menu_found,29,html,https://lamerise.alsace/en/a-la-carte/,1,,2026-10-15
 la-nouvelle-auberge,menu_found,19,html,https://www.nauberge.com/a-la-carte/,1,,2026-10-15
 la-paix,no_menu_found,0,,https://www.corinthia.com/en-gb/brussels/la-paix/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
+la-paix-tokyo-chuo,menu_maybe,6,html,https://lapaix-m.jp/2026/10/11/1824/,1,,2026-12-22
 la-palme-d-or,menu_found,21,pdf,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_FR.pdf,1,,2026-10-18
 la-palmeraie,no_menu_found,0,,https://www.chateauvalmer.com/documentpdf/carte-restaurant-le-jardin/,,chrome: 3 menu-like links; 12 more tried,2026-10-19
 la-palta,menu_found,12,html,https://www.lapalta.it/menu/,1,,2026-10-18
@@ -2011,6 +2093,7 @@ la-sirena,no_menu_found,0,,https://www.lasirenabv.com/menu,,chrome: 1 menu-like 
 la-societe,no_menu_found,0,,https://restaurant-lasociete.de/,,chrome: 0 menu-like links; 7 more tried,2026-10-19
 la-source,menu_found,12,html,https://lacharpiniere.com/en/menu-du-week-end-2/,1,chrome: found via the sitemap,2026-10-20
 la-speranzina,no_menu_found,0,,https://www.lasperanzina.it/,,chrome: 0 menu-like links; 15 more tried,2026-10-19
+la-spigola,menu_found,17,html,https://www.ristorantelaspigola.it/en/menu/dinner-menu/,1,chrome: found via the sitemap,2026-12-22
 la-stua-de-michil,menu_found,37,pdf,https://www.lastuademichil.it/images/pdf/menu-en.pdf,1,,2026-10-16
 la-table-breizh-cafe,menu_found,12,html,https://www.breizhcafe.com/menus,1,,2026-10-16
 la-table-d-antonio-salvatore,no_menu_found,0,,https://latabledantoniosalvatore.com/,,chrome: 0 menu-like links; 7 more tried,2026-10-19
@@ -2018,6 +2101,7 @@ la-table-d-armante,menu_found,23,pdf,https://almae-collection.com/armancette/wp-
 la-table-d-asten,menu_found,13,html,https://www.asten-restaurant.fr/2026/04/03/cuisine-de-saison-binic-evolution-menus/,,chrome: store failed: ValueError,2026-10-19
 la-table-d-aurelien-largeau,menu_found,12,pdf,https://www.latabledaurelienlargeau.fr/s/Menu-14-Juillet-2026-y762.pdf,1,,2026-10-16
 la-table-d-hotes,menu_maybe,10,html,https://www.rotisserie-chambertin.com/la-table-dhote/,1,,2026-10-20
+la-table-d-hotes-gironde-bordeaux,menu_found,14,html,https://quatrieme-mur.com/menu-decembre-2023/,1,chrome: found via the sitemap,2026-12-22
 la-table-d-olivier-nasti,menu_maybe,6,pdf,https://www.lechambard.fr/media/original/69d4b9882da2a/carte-des-soins-le-chambard-relais-chateaux-kaysersberg.pdf,1,,2026-10-20
 la-table-d-uzes,menu_maybe,5,pdf,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,1,,2026-10-15
 la-table-de-cedric-bechade,menu_maybe,7,pdf,https://www.aubergebasque.com/wp-content/uploads/2026/07/Randonnee-culinaire-CARTE-SITE-INTERNET.pdf,1,,2026-10-20
@@ -2115,8 +2199,10 @@ lastage,menu_found,39,html,https://restaurantlastage.nl/menu-eng/,1,,2026-10-15
 latlantide-1874-maison-gueho,menu_found,22,html,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,1,,2026-10-16
 latour,no_menu_found,2,,https://restaurantlatour.nl/menukaart/menukaart/,,chrome: 2 menu-like links; 12 more tried,2026-10-19
 lauberge-de-bagatelle,menu_found,22,html,https://www.aubergedebagatelle.fr/menus/,1,,2026-10-16
+lauda,menu_found,25,pdf,https://cms.andronis.com/app/uploads/sites/115/2026/04/Lauda-Bar-Menu-2026.pdf,1,,2026-12-22
 laudensacks,no_menu_found,1,,https://www.laudensacks.de/,,chrome: 1 menu-like links; 14 more tried,2026-10-19
 laurie-raphael,menu_found,24,pdf,https://laurieraphael.com/wp-content/uploads/2026/09/LAURIE-RAPHAEL-MENU-WEB-ANG-24-09-26-1.pdf,1,,2026-10-16
+lava,no_menu_found,1,,https://granhoteltaoro.com/en/tasting-menu-oka-by-ricardo-sanz/,,chrome: 2 menu-like links; 14 more tried,2026-12-22
 lavandin,menu_found,33,pdf,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/08/LE-GRILL-ODS-WEB-FR-EN-21-08-1.pdf,1,,2026-10-20
 lazy-bear,menu_maybe,8,html,https://www.lazybearsf.com/dinner/,1,,2026-10-18
 lazy-betty,menu_found,32,pdf,https://www.lazybettyatl.com/_files/ugd/891541_d6082a0bbb2144ae93156807f54a9284.pdf,1,,2026-10-15
@@ -2166,6 +2252,7 @@ le-coucou,menu_found,61,html,https://lecoucou.com/,1,,2026-10-15
 le-dorer,menu_maybe,11,html,https://www.ledorer.com/about-3,,chrome: store failed: ValueError,2026-10-19
 le-doyenne,menu_found,20,html,https://ledoyennerestaurant.com/restaurant-en-2/,,chrome: store failed: ValueError,2026-10-18
 le-du,no_menu_found,0,,https://www.ledubkk.com/,,chrome: 0 menu-like links; 8 more tried,2026-10-18
+le-epifaan,no_menu_found,3,,https://leepifaan.com/,,chrome: 0 menu-like links; 5 more tried,2026-12-22
 le-faham,no_menu_found,1,,https://lefaham.com/,,chrome: 3 menu-like links; 9 more tried,2026-10-19
 le-farcon,no_menu_found,0,,https://www.lefarcon.fr/nos-menus/,,chrome: 3 menu-like links; 12 more tried,2026-10-19
 le-favori,robots,0,,,,robots.txt disallows the home page,2026-10-18
@@ -2240,7 +2327,6 @@ le-puits-saint-jacques,no_menu_found,0,,https://lepuitssaintjacques.fr/fr/19-men
 le-puy-tilleul,menu_found,14,pdf,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-2026.pdf,1,,2026-10-20
 le-raisin,menu_found,26,pdf,https://www.leraisin.com/wp-content/uploads/2026/09/Menus-actuels-25-09-26-1.pdf,1,,2026-10-15
 le-refuge-des-gourmets,menu_found,14,pdf,https://refugedesgourmets.com/media/original/carte-bistro-du-15-au-17-octobre-2026.pdf,1,,2026-10-16
-le-relais-de-la-poste,menu_maybe,8,html,https://www.relaisposte.com/en/the-tables/fine-dinning.html,1,,2026-10-15
 le-relais-des-moines,menu_found,38,pdf,https://www.lerelaisdesmoines.com/media/original/5726fee88f4e1/151026-fetes-rdm_menu_web.pdf,1,,2026-10-15
 le-restaurant,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 8 more tried,2026-10-19
 le-roannay,menu_found,25,html,https://roannay.be/en/restaurant-menu-en/,1,,2026-10-16
@@ -2251,6 +2337,7 @@ le-saint-placide,menu_found,21,html,https://www.st-placide.com/la-carte,1,,2026-
 le-sarkara,menu_found,77,pdf,https://www.lek2palace.com/media/original/5c115c2415935/5c175c9ca6c7c/carte-altiplano-k2p.pdf,1,,2026-10-20
 le-sergent-recruteur,menu_found,54,html,https://www.lesergentrecruteur.fr/en/menus/,1,,2026-10-16
 le-skiff-club,no_menu_found,3,,https://lepyla.com/restaurant-creperie-pizzeria-degustation/,,chrome: 1 menu-like links; 15 more tried,2026-10-20
+le-sputnik,no_menu_found,2,,https://le-sputnik.jp/,,chrome: 0 menu-like links; 6 more tried,2026-12-22
 le-suquet,menu_maybe,10,html,https://www.bras.fr/les-menus/menu-aubrac/,1,,2026-10-20
 le-taillevent,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 le-temple,no_menu_found,0,,https://www.le-temple.de/,,chrome: 0 menu-like links; 10 more tried,2026-10-19
@@ -2290,7 +2377,7 @@ les-ducs-de-lorraine,menu_found,31,html,https://restaurant-ducsdelorraine.com/re
 les-explorateurs,menu_found,32,pdf,https://cms.hotelpashmina.com/wp-content/uploads/2026/03/Les-Explorateurs-11-eme-version-.pdf,1,,2026-10-20
 les-foudres,no_menu_found,0,,https://lesfoudres.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 les-freres-ibarboure,menu_found,15,pdf,https://freresibarboure.com/media/1195/download/LA%20CARTE.pdf?v=1&inline=1,1,,2026-10-18
-les-fresques,menu_found,19,html,https://vigiers.com/fr/brasserie-restaurant-bergerac-dordogne.php,,chrome: store failed: ValueError,2026-10-19
+les-fresques-dordogne-monestier,menu_found,15,html,https://vigiers.com/fr/brasserie-restaurant-bergerac-dordogne.php,1,chrome: found via the site's navigation,2026-12-22
 les-funambules,menu_found,17,html,https://www.restaurantlesfunambules.com,1,,2026-10-15
 les-genets,menu_maybe,11,html,https://www.restaurant-les-genets.fr/bistronomie/menu-bistronomique/,1,,2026-10-16
 les-gourmands,menu_found,15,html,https://www.les-gourmands.be/menu-incontournable/,1,,2026-10-20
@@ -2306,6 +2393,7 @@ les-pieds-dans-le-plat,menu_found,17,html,https://www.lespiedsdansleplat.be/gene
 les-plaisirs-gourmands,menu_found,30,html,https://les-plaisirs-gourmands.com/en/menu-and-dishes/,1,,2026-10-18
 les-pres-d-eugenie,menu_maybe,11,html,https://lespresdeugenie.com/en/product/rustic-menu-1-la-ferme-aux-grives-2/,1,,2026-10-15
 les-reflets,menu_maybe,9,html,https://www.restaurantlesreflets.fr/menus-carte/,1,,2026-10-16
+les-saisons,menu_found,43,html,https://www.imperialhotel.co.jp/tokyo/restaurant/les-saisons/menu,1,,2026-12-22
 les-terraillers,no_menu_found,0,,https://www.lesterraillers.fr/wp-content/uploads/2026/10/MENU-ENG-SITE-1.pdf,,chrome: 3 menu-like links; 14 more tried,2026-10-19
 les-tonnelles-budoonoki,robots,0,,,,robots.txt disallows the home page,2026-10-15
 les-trois-rochers,menu_maybe,7,html,https://www.trimen.fr/la-carte-du-restaurant/,1,,2026-10-20
@@ -2316,6 +2404,7 @@ levant,no_menu_found,0,,https://levantnyc.com/,,chrome: 0 menu-like links; 7 mor
 leveil-des-sens,menu_found,13,html,https://www.restaurant-leveildessens.fr/restaurant-mayenne_nos-menus_l-eveil-des-sens.phtml,1,,2026-10-16
 levitate,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 10 more tried,2026-10-19
 li-galli,menu_found,51,pdf,https://www.ligallirestaurant.it/cms-admin/materiale/pagine/file-798-L1/LiGalliFoodENG.pdf,1,,2026-10-16
+liana,no_menu_found,0,,https://www.lianarestaurant.com/menus,,chrome: 2 menu-like links; 14 more tried,2026-12-22
 liath,menu_found,14,html,https://www.liathrestaurant.com/,1,,2026-10-15
 librije-s-zusje,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 lido-84,no_menu_found,0,,https://www.ristorantelido84.com/,,chrome: 0 menu-like links; 10 more tried,2026-10-18
@@ -2336,6 +2425,7 @@ lingnan-house,menu_found,31,pdf,https://picasso.rosewoodhotelgroup.com/asset/7c8
 lionni,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 lita,bot_blocked,0,,,,chrome: cloudflare challenge page,2026-10-19
 little-bird,menu_found,16,html,https://www.littlebirdbar.com/menu,,chrome: store failed: ValueError,2026-10-18
+little-pearl,menu_maybe,6,html,https://www.littlepearldc.com/menu/,1,chrome: found via a usual menu address,2026-12-22
 lizz,menu_maybe,6,pdf,https://wshs.nl/wp-content/uploads/2026/08/LIZZ-Menu-zomer-2026-website-2.pdf,1,,2026-10-15
 llangoed-hall,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 llavor,menu_maybe,8,html,https://restaurantellavor.com/menu-largo/,,chrome: store failed: ValueError,2026-10-19
@@ -2345,6 +2435,7 @@ loam,no_menu_found,0,,https://ideabagno.ro/t-shirts/food,,chrome: 1 menu-like li
 loca-niru,menu_found,42,pdf,https://locaniru.sg/wp-content/uploads/2026/09/Loca-Niru-Digital-Dinner-Menu-Autumn.pdf,1,,2026-10-16
 local,bot_blocked,0,,,,cloudflare: https://www.ristorantelocal.com/: HTTP 403,2026-10-18
 localis,menu_maybe,8,html,https://localissacramento.com/news-items/category/food,,chrome: store failed: ValueError,2026-10-19
+locanda-baggio,menu_maybe,7,html,https://locandabaggio.it/index.php/menu/,1,chrome: found via the sitemap,2026-12-22
 locanda-barbarossa,no_menu_found,0,,https://www.kraeuterhotel.ch/de/hikashop-menu-for-categories-listing.html,,chrome: 1 menu-like links; 13 more tried,2026-10-19
 locanda-de-banchieri,no_menu_found,0,,https://www.locandadebanchieri.it/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 locanda-del-pilone,menu_found,15,html,https://www.locandadelpilone.com/blog/menu-locanda-del-pilone/,,chrome: store failed: ValueError,2026-10-19
@@ -2402,6 +2493,7 @@ lurra,no_menu_found,0,,https://lurrakyoto.com/,,chrome: 0 menu-like links; 4 mor
 lutum,no_menu_found,1,,https://restaurantlutum.nl/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
 lux-lucis,menu_found,46,pdf,https://www.principefortedeimarmi.com/assets/uploads/pdf/menu/menu-ll-26.pdf,1,,2026-10-20
 lvn-restaurant-at-bird-in-hand,no_menu_found,0,,https://birdinhand.com.au/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
+lycabettus,menu_found,37,pdf,https://cms.andronis.com/app/uploads/sites/125/2026/07/GLUTEN-FREE-DEGUSTATION-WITH-PRICES-2026.pdf,1,,2026-12-22
 lyla,no_menu_found,0,,https://lylaedinburgh.co.uk/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
 lympstone-manor,menu_found,26,html,https://lympstonemanor.co.uk/signature-tasting-menu/,1,,2026-10-15
 lyst,menu_maybe,5,html,https://restaurantlyst.com/,1,,2026-10-15
@@ -2464,12 +2556,14 @@ mallory-gabsi,menu_found,17,html,https://mallory-gabsi.com/en/menus/,1,,2026-10-
 maltacina,no_menu_found,1,,https://www.maltacina.com/,,chrome: 1 menu-like links; 15 more tried,2026-10-19
 maltes-hidden-kitchen,menu_found,25,pdf,https://exquisite-concepts.com/downloads/Menue.pdf,1,,2026-10-20
 mamani,menu_found,46,pdf,https://cdn.sanity.io/files/2gup0440/production/65a17462cff4c018dc3364096d79cc09661c244b.pdf,1,,2026-10-16
+mamesa,menu_maybe,5,pdf,https://www.weisseskreuz.it/fileadmin/userdaten/downloads/mamesa/Mamesa_Menue.pdf,1,,2026-12-22
 man-ho,no_menu_found,0,,https://www.marriott.com.cn/hotels/hkgdt-jw-marriott-hotel-hong-kong/dining/man-ho-chinese-restaurant/,,chrome: 0 menu-like links; 15 more tried,2026-10-19
 man-wah,no_menu_found,4,,https://www.mandarinoriental.com/en/hong-kong/victoria-harbour/dine,,chrome: 2 menu-like links; 15 more tried,2026-10-20
 mana,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-19
 manao,bot_blocked,0,,,,cloudflare: https://manao.ae/: HTTP 403,2026-10-16
 mandibule,no_menu_found,1,,https://www.mandibulerestaurant.com/menus-carte/,,chrome: 2 menu-like links; 15 more tried,2026-10-19
 mangold,no_menu_found,0,,https://www.restaurant-mangold.at/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
+manhatta,menu_found,60,html,https://www.manhattarestaurant.com/restaurant-menu/,1,,2026-12-22
 mani,menu_found,53,html,https://www.restaurantemani.com.br/menu-ingles/,,chrome: store failed: ValueError,2026-10-19
 manjuji-hakuran,no_menu_found,1,,https://manjujihakuran.com/course/,,chrome: 3 menu-like links; 10 more tried,2026-10-19
 mankamero,no_menu_found,3,,https://mankamerou.com/about/foods/,,chrome: 1 menu-like links; 10 more tried,2026-10-18
@@ -2498,6 +2592,7 @@ mari,menu_found,15,pdf,https://marinyc.com/wp-content/uploads/2026/03/Beverage-M
 marie,menu_found,12,html,https://www.restaurantmarie.de/menue/,1,,2026-10-16
 marienhof,no_menu_found,0,,https://www.marienhof.nl/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 marlene,no_menu_found,2,,https://marlene.pt/en/menu/,,chrome: 1 menu-like links; 8 more tried,2026-10-19
+marmurio-do-rio,no_menu_found,1,,https://www.marmuriodorio.es/es/menu,,chrome: 1 menu-like links; 7 more tried,2026-12-22
 marotta,menu_maybe,8,pdf,https://marottaristorante.com/wp-content/uploads/2026/10/Menu-Marotta-Carta-Botanika-Ottobre-2026-1.pdf,1,,2026-10-18
 marrees,no_menu_found,0,,https://www.restaurantmarrees.nl/menukaart/,,chrome: 3 menu-like links; 12 more tried,2026-10-19
 marsan,menu_found,25,pdf,https://hapi.mmcreation.com/hapidam/fc1c35a3-63bd-4a8f-b022-bdc0e723f978/FR%20-%2008.10%20-%20menu%20en%208%20services.pdf,1,,2026-10-15
@@ -2513,6 +2608,7 @@ masayoshi,no_menu_found,2,,https://www.masayoshi.ca/menu,,chrome: 2 menu-like li
 mashiro,no_menu_found,0,,https://mashiro-kyoto.com/menu/,,chrome: 1 menu-like links; 13 more tried,2026-10-19
 masque,menu_found,16,pdf,https://www.masquerestaurant.com/s/Masque-mix-food-menu-Feb-2025.pdf,1,,2026-10-15
 massana,menu_maybe,5,pdf,https://www.restaurantmassana.com/wp-content/uploads/2026/05/CAT_Menu_Massana.pdf,1,,2026-10-15
+masseria,menu_found,19,html,https://www.masseria-dc.com/4coursemenu,1,chrome: found via the sitemap,2026-12-22
 massimo-camia,no_menu_found,0,,https://www.massimocamia.it/,,chrome: 0 menu-like links; 5 more tried,2026-10-19
 masters,menu_maybe,10,pdf,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/04/Menuekarte_Floraison.pdf,1,,2026-10-18
 masuda,no_menu_found,3,,https://kb6m400.gorp.jp/,,chrome: 0 menu-like links; 5 more tried,2026-10-20
@@ -2523,6 +2619,7 @@ matsuya,robots,0,,,,robots.txt disallows the home page,2026-10-15
 matthias,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 8 more tried,2026-10-19
 mavrommatis,menu_found,25,pdf,https://www.mavrommatis.com/wp-content/uploads/2023/07/boulogne_qrcode_menu_072023.pdf,,chrome: store failed: ValueError,2026-10-19
 max-cekot-kitchen,no_menu_found,1,,https://maxcekot.com/en/,,chrome: 1 menu-like links; 11 more tried,2026-10-19
+maxi,no_menu_found,1,,https://www.hotelcapolagala.com/,,chrome: 1 menu-like links; 14 more tried,2026-12-22
 maximilian-lorenz,menu_found,25,html,https://maximilianlorenz.de/en/speisekarte-restaurant-maximilian-lorenz/,1,,2026-10-15
 maximin-hellio,menu_maybe,5,html,https://www.maximinhellio.fr/,1,,2026-10-16
 maximo,menu_found,77,pdf,https://www.maximobistrot.com.mx/wp-content/uploads/2026/10/Menu-Web-14-de-Octubre.pdf,1,,2026-10-15
@@ -2541,6 +2638,7 @@ meju,no_menu_found,0,,https://mejunyc.com/menu/,,chrome: 2 menu-like links; 6 mo
 melchior,menu_maybe,5,html,https://www.melchi-or.be/nl/menu,1,,2026-10-18
 meli-melo,no_menu_found,0,,https://melimelo-sapporo.com/cms/5%e6%9c%88%e3%82%88%e3%82%8a%e3%83%a9%e3%83%b3%e3%83%81%e3%82%b3%e3%83%bc%e3%82%b9%e5%86%8d%e9%96%8b%e8%87%b4%e3%81%97%e3%81%be%e3%81%99/,,chrome: 4 menu-like links; 12 more tried,2026-10-19
 melisse,menu_found,66,html,https://www.citrinandmelisse.com/menus,1,,2026-10-15
+melos,menu_maybe,9,pdf,https://melosrestaurant.com/cartas/CARTA-MELOS.pdf,1,,2026-12-22
 menssa,menu_maybe,10,pdf,https://www.menssa.be/_files/ugd/d3e3a6_e6fc32128e5b42d88948f5e199c87135.pdf,1,,2026-10-18
 merci,menu_found,45,html,https://mercifc.com/menu,1,,2026-10-15
 mere-brazier,menu_found,25,html,https://lamerebrazier.fr/fr/cartes-et-menus/,1,,2026-10-15
@@ -2555,6 +2653,7 @@ messina,menu_found,17,pdf,https://restaurantemessina.com/nochevieja25/MenuNocheV
 meta,no_menu_found,1,,https://metarestaurant.sg/menu/,,chrome: 1 menu-like links; 6 more tried,2026-10-20
 meta-lugano,menu_found,39,pdf,https://staging2.metarestaurant.ch/menu-pdf/METARESTAURANT_LUNCH%20MENU_0526.pdf,1,,2026-10-15
 meteora,menu_found,32,html,https://meteora.la/menu,1,,2026-10-16
+metis-roppongi,menu_maybe,8,html,https://metis-roppongi.jp/category/gallery/,1,chrome: found via the site's navigation,2026-12-22
 mews,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 mezcaleria-alma,menu_found,39,pdf,https://www.mezcaleriaalma.com/s/MEZCALERIA-MENUS-WEB-VERSION-july-2026-nwfb.pdf,1,,2026-10-16
 mezra-yalkavak,no_menu_found,0,,https://mezrayalikavak.com/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
@@ -2578,6 +2677,7 @@ mind,no_menu_found,0,,https://www.mind-dining.de/,,chrome: 0 menu-like links; 12
 minetta-tavern,menu_found,14,html,https://minettatavern.shop/menu,1,,2026-10-16
 ming-court-minhang,menu_found,68,pdf,https://www.mingcourt.com.hk/wp-content/uploads/2026/08/MCWAN_Lunch-ALC-Menu_Aug-2026_digital-ver.pdf,1,,2026-10-16
 mingles,hand_recipe,,,,,,
+minibar,no_menu_found,0,,https://www.minibarbyjoseandres.com/,,chrome: 0 menu-like links; 11 more tried,2026-12-22
 mint,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 mipon,menu_maybe,8,html,https://www.grandmayfull.com/dining/MIPON,1,,2026-10-20
 mirabelle,no_menu_found,0,,https://www.restaurantmirabelle.no/,,chrome: 0 menu-like links; 10 more tried,2026-10-19
@@ -2587,6 +2687,7 @@ miramonti-l-altro,menu_found,45,html,https://www.miramontilaltro.com/en/menu-en/
 mirazur,hand_recipe,,,,,,
 misera,menu_maybe,5,html,https://nicolasmisera.com/,,chrome: store failed: ValueError,2026-10-19
 mister-jiu-s,menu_found,50,pdf,https://www.misterjius.com/s/TRIFOLD-REG-062526.pdf,,chrome: store failed: ValueError,2026-10-19
+mita-dc-shaw,menu_found,26,pdf,https://www.mitadc.com/_files/ugd/96bbc3_1b2272b41e534b3b94659787ba651dc5.pdf,1,,2026-12-22
 mitsuyasu,no_menu_found,1,,https://kyoto-mitsuyasu.com/cuisine/,,chrome: 1 menu-like links; 7 more tried,2026-10-18
 mittermeier,menu_maybe,10,html,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,,chrome: store failed: ValueError,2026-10-19
 miura,menu_maybe,6,html,https://miura-beverlyhills.com/,1,,2026-10-16
@@ -2669,6 +2770,7 @@ musoan,menu_maybe,5,html,https://naramusouan.com/menu/,1,,2026-10-18
 mutra,menu_found,39,html,https://mutramiami.com/pages/menus,,chrome: store failed: ValueError,2026-10-19
 muxgo,no_menu_found,4,,https://muxgo.es/wp-content/uploads/2026/03/MENU-MUXGO-TUNERA-ING.pdf,,chrome: 1 menu-like links; 9 more tried,2026-10-19
 n-naka,no_menu_found,3,,https://n-naka.com/more-information,,chrome: 1 menu-like links; 5 more tried,2026-10-19
+n-uovo-vino-e-cucina,robots,0,,,,robots.txt disallows the home page,2026-12-22
 nabeno-ism,menu_found,24,html,https://www.nabeno-ism.tokyo/dinner/,1,,2026-10-18
 nacre,menu_maybe,8,html,https://www.restaurant-nacre.com/,1,,2026-10-15
 nae-um,menu_found,34,html,https://naeum.sg/menu/,1,,2026-10-16
@@ -2676,10 +2778,12 @@ nagamoto,robots,0,,,,robots.txt disallows the home page,2026-10-18
 naides,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-18
 nakamitsu,no_menu_found,0,,https://nakamitsu-kyoto.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 nakatani,no_menu_found,0,,https://restaurant-nakatani.com/?section=menu,,chrome: 1 menu-like links; 10 more tried,2026-10-19
+nami-formerly-noble-kitchen,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-12-22
 nari,menu_found,29,html,https://www.narisf.com/food-menu,1,,2026-10-18
 narisawa-tokyo-minato,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-18
 narmor,no_menu_found,0,,https://narimorurla.com/fine-dining,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 narval,no_menu_found,0,,https://restaurantnarval.ca/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
+nassau,menu_maybe,7,pdf,https://prinsenhof.nl/wp-content/uploads/2026/11/ALC.NASSAU.NED_.pdf,1,,2026-12-22
 nathan,menu_found,38,html,https://www.restaurant-nathan.be/en/atmosphere/,,chrome: store failed: ValueError,2026-10-19
 nawa,menu_found,16,html,https://nawathaicuisine.com/cuisine/,1,,2026-10-18
 nazionale,menu_found,50,pdf,https://ristorante.ilnazionale.com/wp-content/uploads/2026/10/CARTA-RISTORANTE-2.pdf,,chrome: store failed: ValueError,2026-10-19
@@ -2719,6 +2823,7 @@ noel,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript;
 noi,menu_found,31,html,https://www.fourseasons.com/hongkong/dining/menus/caprice-signature-menu.html,1,,2026-10-18
 noksu,menu_found,33,html,https://noksunyc.com/,1,,2026-10-18
 nomicos,robots,0,,,,robots.txt disallows the home page,2026-10-18
+nomos-ante,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-12-22
 noni,menu_found,23,pdf,https://noni.com.mt/wp-content/uploads/2025/12/Menu-Noni.pdf,1,,2026-10-16
 noor,menu_found,17,pdf,https://noorrestaurant.es/Menu_ESP.pdf,1,,2026-10-15
 noor-hoogkerk,menu_found,19,html,https://noor.nl/en/menu/,1,,2026-10-15
@@ -2729,6 +2834,7 @@ nostrano,no_menu_found,0,,https://www.nostranoristorante.it/it/menu,,chrome: 1 m
 nour,menu_found,18,html,https://restaurantnour.se/news/nour-dna/,,chrome: store failed: ValueError,2026-10-19
 nouri,menu_found,39,html,https://nouri.com.sg/crossroads-menu-manioka/,1,,2026-10-16
 nova,menu_maybe,8,html,https://novarestaurante.com/regala-nova/,,chrome: store failed: ValueError,2026-10-19
+novaela,menu_maybe,8,html,https://novaela.nl/menu/,1,,2026-12-22
 nove,menu_found,12,html,https://www.noveristorante.it/menu.html,1,,2026-10-16
 noz-17,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 nozawa-bar,bot_blocked,0,,,,cloudflare: https://www.nozawabar.com/: HTTP 403,2026-10-16
@@ -2786,6 +2892,7 @@ okina,no_menu_found,2,,https://saga-okina.com/,,chrome: 1 menu-like links; 6 mor
 ola-martin-berasategui,menu_found,48,html,https://taykohotels.com/en/bilbao/gastronomia/menus-navidad-ola-restaurante/,1,,2026-10-15
 old-dutch,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 old-stamp-house,menu_found,24,pdf,https://www.oldstamphouse.com/wp-content/uploads/2026/10/Dinner-Autumn26.pdf,1,,2026-10-18
+olde-marckt,no_menu_found,2,,https://www.oldemarckt.nl/menukaart/,,chrome: 2 menu-like links; 12 more tried,2026-12-22
 olio,menu_found,17,html,https://ristoranteolio.it/it/menu-bistrot/,1,,2026-10-18
 olive-tree,menu_found,20,pdf,https://olivetreebath.co.uk/wp-content/uploads/2026/04/12308-TQH-April-retainer-A-la-carte-menu.pdf,,chrome: store failed: ValueError,2026-10-19
 olivea-farm-to-table,no_menu_found,0,,https://www.oliveafarmtotable.com/,,chrome: 0 menu-like links; 8 more tried,2026-10-19
@@ -2793,6 +2900,7 @@ olivijn,robots,0,,,,robots.txt disallows the home page,2026-10-16
 olo,menu_found,21,html,https://olo-ravintola.fi/en/menu-olo/,1,,2026-10-15
 oma,menu_found,29,html,https://www.oma.london/sample-food-menu,1,,2026-10-15
 omakase,menu_found,17,html,https://www.omakasesf.com/sake,,chrome: store failed: ValueError,2026-10-19
+omakase-at-barracks-row,no_menu_found,1,,https://omakasebarracksrow.com/,,chrome: 2 menu-like links; 15 more tried,2026-12-22
 omakase-by-sergey-pak,menu_found,61,html,https://www.debergenske.no/en/bergen/restaurants/frescohallen,1,,2026-10-20
 omakase-by-walt,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 omakase-stevens,menu_found,23,pdf,https://www.omakase.com.sg/_files/ugd/9b60c2_3d17ca5ace744903950cc2629ff7512f.pdf,1,,2026-10-16
@@ -2814,11 +2922,13 @@ opheem,menu_found,28,html,https://opheem.com/menu/,1,,2026-10-15
 ophelia,no_menu_found,0,,https://www.restaurant-ophelia.de/,,chrome: 0 menu-like links; 10 more tried,2026-10-18
 opus,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 opus-v,menu_found,26,html,https://info.engelhorn.com/en/gastronomy/opus-v/evening-menu/,1,,2026-10-15
+or-esh,menu_found,58,html,https://www.oresh.com/menus/,1,,2026-12-22
 orangerie,menu_found,17,html,https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,1,,2026-10-16
 orfali-bros,menu_found,33,html,https://orfalibros.com/the-og-menu/,1,,2026-10-15
 origen,no_menu_found,0,,https://www.origencarcaixent.com/menus/,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 origine,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 origines,menu_maybe,6,html,https://www.restaurant-origines.fr/fr/hotel/,,chrome: store failed: ValueError,2026-10-19
+origines-paris-8th-elysee,menu_found,52,html,https://www.origines-restaurant.com/en/menus/,1,,2026-12-22
 oriole,no_menu_found,0,,https://www.oriolechicago.com/menu,,chrome: 1 menu-like links; 8 more tried,2026-10-18
 orma-roma,menu_maybe,7,pdf,https://ormaroma.it/wp-content/uploads/2026/08/MENU-IT.pdf,1,,2026-10-18
 ormer,bot_blocked,0,,,,cloudflare: https://www.flemings-mayfair.co.uk/fine-dining-london/ormer-mayfair-restaurant: HTTP 403,2026-10-20
@@ -2860,6 +2970,7 @@ ox-reykjavik,no_menu_found,0,,,,chrome: home page has almost no text without Jav
 oxalis,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 oxomoco,menu_found,45,html,https://www.oxomoconyc.com/menus/,1,,2026-10-16
 oxte,no_menu_found,1,,https://www.restaurant-oxte.com/,,chrome: 1 menu-like links; 11 more tried,2026-10-19
+oyster-oyster,menu_found,26,html,https://www.oysteroysterdc.com/menus/,1,,2026-12-22
 oz,menu_maybe,5,html,https://www.oz-restaurant.com/philosophie,,chrome: store failed: ValueError,2026-10-19
 p-greco,menu_maybe,6,html,https://www.pgreco.jp/,1,,2026-10-16
 pablo,robots,0,,,,robots.txt disallows the home page,2026-10-18
@@ -2927,6 +3038,7 @@ philipp-soldan,menu_maybe,7,pdf,https://sonne-frankenberg.de/wp-content/uploads/
 philippe-fauchet,robots,0,,,,robots.txt disallows the home page,2026-10-18
 philippe-meyers,menu_found,15,html,https://www.philippe-meyers.be/sensationsgourmandes,1,,2026-10-15
 piano35,menu_maybe,6,html,https://www.piano35.com/ristorante/,,chrome: store failed: ValueError,2026-10-19
+piao-xiang,menu_maybe,7,html,https://www.piao-xiang.com/dictionary/,1,,2026-12-22
 piazza-duomo,no_menu_found,4,,https://www.piazzaduomoalba.it/wp-content/uploads/2025/03/tartufo-degustazione-ita-06-10.pdf,,chrome: 1 menu-like links; 13 more tried,2026-10-18
 piazzetta-milu,menu_found,13,html,https://piazzettamilu.it/riconoscimenti/,,chrome: store failed: ValueError,2026-10-18
 pic-beau-rivage-palace,no_menu_found,2,,https://www.anne-sophie-pic.com/pic-au-beau-rivage-palace,,chrome: 0 menu-like links; 15 more tried,2026-10-20
@@ -2942,6 +3054,7 @@ pietsch,menu_maybe,8,html,https://robin-pietsch.de/restaurant-pietsch/,1,,2026-1
 pilgrim,no_menu_found,2,,https://www.pilgrimparis.com/en/menu,,chrome: 1 menu-like links; 7 more tried,2026-10-19
 piment,menu_maybe,7,html,https://restaurant-piment.de/menu/,1,,2026-10-15
 pine,menu_found,19,html,https://www.restaurantpine.co.uk/copy-of-dining,1,,2026-10-16
+pineapple-pearls,no_menu_found,0,,https://www.pineappleandpearls.com/,,chrome: 0 menu-like links; 9 more tried,2026-12-22
 pipe-and-glass,menu_found,41,pdf,https://www.pipeandglass.co.uk/s/Lunch-Menu-jfe7.pdf,1,,2026-10-15
 pipero-roma,bot_blocked,0,,,,cloudflare: https://www.piperoroma.it/: HTTP 403,2026-10-16
 plaisance-by-mauro-colagreco,bot_blocked,0,,,,cloudflare: https://plaisancehk.com/: HTTP 403,2026-10-16
@@ -2959,6 +3072,7 @@ porcino,menu_found,31,pdf,https://www.badiahill.com/site/assets/files/3822/menu_
 porte-neuf,menu_maybe,5,html,https://www.porteneuf.de/,1,,2026-10-16
 portland,menu_found,36,pdf,https://portland.wrg-media.com/Website - 07.10 Lunch menu 2026 - Google Docs.pdf,1,,2026-10-15
 posthoorn,no_menu_found,0,,https://www.posthoorn.eu/nl/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
+potager,menu_found,17,html,https://potagerkl.com/entrecotekl/,1,chrome: found via the site's navigation,2026-12-22
 potong,menu_maybe,10,html,https://www.restaurantpotong.com/tasting-menu,1,,2026-10-15
 pottkind,menu_maybe,10,html,https://www.restaurant-pottkind.de/carte-blanche-men-vegitarisch,,chrome: store failed: ValueError,2026-10-19
 pourquoi-pas,no_menu_found,0,,https://www.castelbrac.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
@@ -3013,6 +3127,7 @@ quirat,menu_maybe,11,html,https://quiratrestaurant.com/gastronomia/,,chrome: sto
 r-haan,no_menu_found,1,,https://www.r-haan.com/th/menu/,,chrome: 1 menu-like links; 15 more tried,2026-10-18
 racine,menu_maybe,7,pdf,https://www.racine.re/wp-content/uploads/2026/08/Racine_CarteDesVins_Definitive_2026_08-08-26.pdf,1,,2026-10-15
 racines,menu_maybe,9,html,https://www.racines-restaurant.fr/la-carte/menu-diner,1,,2026-10-15
+racines-alpes-maritimes-nice,menu_maybe,9,html,https://www.restaurant-racines-nice.com/menu,1,,2026-12-22
 racines-sheung-wan,menu_found,24,pdf,https://irp.cdn-website.com/b37de4e1/files/uploaded/Website+Menu+-+Pairing+plenitude+Oct.pdf,1,,2026-10-16
 radio,no_menu_found,1,,https://radio-en-direct.app/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 radis,no_menu_found,0,,https://restauranteradis.es/,,chrome: 0 menu-like links; 7 more tried,2026-10-19
@@ -3021,6 +3136,7 @@ raku,no_menu_found,0,,https://www.beatricevenezi.com/lander,,chrome: 0 menu-like
 rakushunsai-sato,no_menu_found,0,,https://rakushunsaisato.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 ramon-freixa-atelier,no_menu_found,1,,https://ramonfreixaatelier.com/en,,chrome: 1 menu-like links; 8 more tried,2026-10-18
 randazzo-s-clam-bar,menu_found,21,html,https://www.randazzosclambarnyc.com/menu,1,,2026-10-15
+rania,menu_found,60,html,https://www.raniadc.com/menu/,1,,2026-12-22
 rar-fine-dining,menu_found,25,html,https://www.hochkoenigin.com/en/hotel-resort/blog/rar-fine-dining-in-maria-alm-10-seats-one-michelin-star-and-plenty-of-personality-wp1501-46.html,1,chrome: found via the sitemap,2026-10-20
 raro-im-muhlenhof,no_menu_found,4,,https://www.raro-restaurant.de/menue,,chrome: 4 menu-like links; 12 more tried,2026-10-19
 rasa,menu_maybe,5,html,https://www.rasaindian.com/menus/,1,,2026-10-15
@@ -3034,6 +3150,7 @@ re-naa,no_menu_found,2,,https://www.restaurantrenaa.no/,,chrome: 0 menu-like lin
 re-santi-e-leoni,no_menu_found,0,,https://resantieleoni.com/menu/,,chrome: 1 menu-like links; 11 more tried,2026-10-19
 real-balneario,menu_found,32,pdf,https://www.realbalneario.com/wp-content/uploads/2026/01/CARTA-OTOÑO-2025-GB-f-1-pdf.pdf,,chrome: store failed: ValueError,2026-10-19
 reale,menu_found,12,pdf,https://www.nikoromito.com/wp-content/uploads/2026/06/Menu-Reale-ITA-con-2606-.pdf,1,,2026-10-15
+reason,menu_found,30,html,https://www.reasonrestaurant.cz/en/menu/discovery/,1,,2026-12-22
 rebel-omakase,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 5 more tried,2026-10-19
 rebelle,menu_found,12,html,https://restaurantrebelle.be/en/menu,1,,2026-10-15
 rebers-pflug,menu_maybe,10,pdf,https://rebers-pflug.de/wp-content/uploads/2026/08/Speisekarte.deutsch-NEUJuli.-26-NEUDESIGN.pdf,1,,2026-10-15
@@ -3043,7 +3160,9 @@ refectorio,menu_found,13,html,https://abadia-retuerta.com/gastronomia/refectorio
 reflet-d-obione,menu_found,13,html,https://www.reflet-obione.com/menu-degustation,1,,2026-10-15
 regueiro,robots,0,,,,robots.txt disallows the home page,2026-10-18
 reikasai,no_menu_found,4,,https://reikasai.jp/reikasai-menu/,,chrome: 2 menu-like links; 12 more tried,2026-10-18
+reina-xiv,menu_found,13,html,https://reina14.com/menu-carta/,1,,2026-12-22
 relais-blu,robots,0,,,,robots.txt disallows the home page,2026-10-16
+relais-de-la-poste,menu_maybe,9,html,https://www.relaisposte.com/fr/actualites/votre-propre-menu-etoile-pour-les-fetes-a-deguster-chez-vous-.html,1,,2026-12-22
 relais-louis-xiii,menu_found,26,html,https://relaislouis13.fr/menus/,1,,2026-10-15
 ren,menu_found,19,html,https://www.tobuhotel.co.jp/levant/restaurant/ren/,1,,2026-10-18
 rene-et-maxime-meilleur,no_menu_found,1,,https://famillemeilleur.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-18
@@ -3063,6 +3182,7 @@ restaurant-andrew-fairlie,menu_found,14,html,https://www.andrewfairlie.co.uk/men
 restaurant-auf-schloss-filseck,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 5 more tried,2026-10-19
 restaurant-aure,menu_found,30,html,https://www.restaurantaure.dk/menu,1,,2026-10-15
 restaurant-brogsitter,menu_found,24,html,https://www.sanct-peter.de/speisekarte/,1,,2026-10-20
+restaurant-calva,no_menu_found,4,,https://restaurantcalva.nl/belevenis-menu/,,chrome: 1 menu-like links; 13 more tried,2026-12-22
 restaurant-charlie,menu_maybe,10,html,https://www.charlietrotters.com/what-is-the-food-for-sinus-infection/,,chrome: store failed: ValueError,2026-10-19
 restaurant-chestnut,no_menu_found,3,,https://www.restaurantchestnutwestcork.ie/menu.php,,chrome: 1 menu-like links; 10 more tried,2026-10-19
 restaurant-de-l-hotel-de-ville,robots,0,,,,robots.txt disallows the home page,2026-10-20
@@ -3071,6 +3191,7 @@ restaurant-de-lauzun,no_menu_found,1,,https://www.restaurant-delauzun.com/les-re
 restaurant-gerber-wyss,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 12 more tried,2026-10-19
 restaurant-girardin,menu_found,12,pdf,https://www.maisondestetes.com/media/original/68dd2519b8ead/68e37ce2802a7/site-fr-carte-met-patisserie.pdf,1,,2026-10-20
 restaurant-gordon-ramsay,menu_maybe,5,html,https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/in-season/four-hands-baan-tepa/,1,,2026-10-15
+restaurant-guy-savoy,menu_found,21,html,https://www.caesars.com/caesars-palace/restaurants/restaurant-guy-savoy/drink-menu,1,,2026-12-22
 restaurant-h,no_menu_found,0,,https://restauranth.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 restaurant-haerlin,menu_found,33,html,https://www.restaurant-haerlin.de/en/menu.html,1,,2026-10-15
 restaurant-herve-busset,no_menu_found,1,,https://restaurant-herve-busset.fr/fr/la-carte.html,,chrome: 1 menu-like links; 13 more tried,2026-10-19
@@ -3121,6 +3242,7 @@ romano,menu_found,110,html,https://www.romanoristorante.it/menu-ristorante-roman
 ron-blaauw,failed,0,,,,chrome: ContextLostError: 页面被刷新，请操作前尝试等待页面刷新或加载完成。 版本: 4.1.1.4; 4 more tried,2026-10-18
 ron-gastrobar,menu_maybe,10,html,https://rongastrobar.nl/en/gastronews/veganuary-with-ron-gastrobar-streetfood,,chrome: store failed: ValueError,2026-10-19
 rooots-nakanoshima,no_menu_found,0,,https://roootsnakanoshima.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-19
+rooster-owl,menu_found,39,html,https://www.roosterowl.com/menu,1,,2026-12-22
 roots,menu_found,24,pdf,https://www.rootsyork.com/wp-content/uploads/2026/09/Signature-Menu-September-2026.pdf,1,,2026-10-16
 rose-s,menu_found,17,pdf,https://img1.wsimg.com/blobby/go/57f70270-cfa3-4feb-9557-3ab7f1b3ce62/downloads/7fe66590-830d-43aa-bbd6-43f58590f975/DINNER%20MENU.pdf?ver=1789590178447,1,,2026-10-15
 rosetta,menu_found,38,html,https://rosetta.com.mx/en/menu-en,1,,2026-10-15
@@ -3134,6 +3256,7 @@ rouge-noir,menu_maybe,7,html,https://www.rougenoir.at/menu,1,,2026-10-16
 row-on-45,menu_found,20,html,https://www.rowon45dubai.com/our-menus,1,,2026-10-15
 row-on-5,menu_maybe,11,pdf,https://www.rowon5london.com/wp-content/uploads/2026/10/VEG-Menu.pdf,1,,2026-10-18
 rozbrat-20,menu_found,45,pdf,https://rozbrat20.com.pl/wp-content/uploads/2023/09/Karta-win.pdf,,chrome: store failed: ValueError,2026-10-19
+rozewied,no_menu_found,2,,https://www.rozewied.nl/menu/,,chrome: 1 menu-like links; 8 more tried,2026-12-22
 rozo,failed,0,,,,chrome: ContextLostError: 页面被刷新，请操作前尝试等待页面刷新或加载完成。 版本: 4.1.1.4; 5 more tried,2026-10-18
 ruben-miralles,robots,0,,,,robots.txt disallows the home page,2026-10-16
 ruche,menu_found,16,html,https://domainelesbruyeres.com/ruche-le-restaurant/,1,,2026-10-18
@@ -3175,6 +3298,7 @@ sakhalin,menu_found,13,pdf,https://wrf.su/Sakhalin_signature.pdf,1,,2026-10-16
 sakurae-toyonaka,robots,0,,,,robots.txt disallows the home page,2026-10-15
 sala,menu_found,32,html,https://www.fondasala.com/restaurant,,chrome: store failed: ValueError,2026-10-19
 sala-de-joao-sa,menu_found,19,pdf,https://restaurantesala.pt/wp-content/uploads/2026/09/Sala-Texturas.pdf,,chrome: store failed: ValueError,2026-10-19
+salabka,no_menu_found,3,,https://salabka.cz/news/nov%C3%A9-menu,,chrome: 4 menu-like links; 12 more tried,2026-12-22
 salsify-at-the-roundhouse,menu_found,22,html,https://salsify.co.za/menus/,1,,2026-10-15
 salt,menu_found,12,html,https://saltbudapest.com/winter-menu-at-salt/,,chrome: store failed: ValueError,2026-10-19
 samrub-samrub-thai,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
@@ -3230,6 +3354,7 @@ seafood-gastro,no_menu_found,0,,https://grandhotel.se/mat-dryck/cadierbaren/meny
 seasonal,no_menu_found,0,,https://stayseasonal.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 sechex-nous,no_menu_found,3,,https://www.sechex-nous.com/fr/,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 sediscesimo-secolo,no_menu_found,2,,https://www.ristorantesedicesimosecolo.it/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
+seeds,menu_found,46,html,https://www.seedsrestaurant.gr/the-menu,1,,2026-12-22
 seesteg,no_menu_found,0,,https://seesteg-norderney.de/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 seestern,menu_maybe,7,pdf,https://hotel.lago-ulm.de/wp-content/uploads/2026/10/Seestern_2026_Herbst_Menue.pdf,1,,2026-10-18
 sein,menu_found,16,html,https://www.restaurant-sein.de/menu/,1,,2026-10-15
@@ -3238,14 +3363,17 @@ seisoka,no_menu_found,0,,,,chrome: home page has almost no text without JavaScri
 seizan,failed,0,,,,chrome: ContextLostError: 页面被刷新，请操作前尝试等待页面刷新或加载完成。 版本: 4.1.1.4; 4 more tried,2026-10-18
 sel-gris,no_menu_found,0,,https://www.selgris.be/en/Menu,,chrome: 1 menu-like links; 10 more tried,2026-10-19
 selby-s-restaurant,menu_found,48,pdf,https://www.selbysrestaurant.com/s/Selbys_Dinner_91126.pdf,1,,2026-10-16
+selene,menu_found,17,pdf,https://selene.gr/media/8ded0f38fe1e69f/sel26_dinnermenus-202606-halfmoon.pdf,1,,2026-12-22
 selfie,no_menu_found,1,,https://wrf.su/Selfie_mainmenu_ru_bar.pdf,,chrome: 1 menu-like links; 15 more tried,2026-10-19
 seline,menu_found,34,pdf,https://www.selinerestaurant.com/s/SAMPLE-SUMMER-MENU.pdf,1,,2026-10-16
 semma,menu_found,36,html,https://www.semma.nyc/,1,,2026-10-16
 sen,no_menu_found,2,,https://kyoto-sen.com/en/sen/,,chrome: 1 menu-like links; 9 more tried,2026-10-20
 sen-omakase,menu_found,21,pdf,https://senomakase.com/wp-content/uploads/2026/08/Menu-Verano-2026.pdf,1,,2026-10-16
+sen-tenkawa,no_menu_found,2,,https://sen-tenkawa.com/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 senns-restaurant,menu_found,20,html,https://www.senns.restaurant/de,1,,2026-10-15
 sens,menu_maybe,6,html,https://www.senstw.com/en/menu,1,,2026-10-16
 sense,menu_maybe,5,html,https://www.restaurantsense.be/kerst-oudjaar,,chrome: store failed: ValueError,2026-10-19
+sense-athens-makrygianni,no_menu_found,0,,https://www.athenswas.gr/,,chrome: 0 menu-like links; 12 more tried,2026-12-22
 sense-den-bosch,menu_found,12,html,https://senserestaurant.nl/fine-dining/,1,,2026-10-16
 senses,no_menu_found,0,,https://sensesrestaurant.pl/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 sensi,menu_found,24,html,https://sensiamalfi.it/en/natural-experience-menu/,1,,2026-10-15
@@ -3275,6 +3403,7 @@ shin-sushi,menu_maybe,6,html,https://bincho-ramen-tarzana.weeblyte.com/menu,1,,2
 shin-yeh-taiwanese-signature,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 5 more tried,2026-10-19
 shingo,no_menu_found,0,,https://www.shingomiami.com/,,chrome: 0 menu-like links; 7 more tried,2026-10-19
 shinji-by-kanesaka,no_menu_found,0,,https://shinjibykanesaka.com/menu/,,chrome: 1 menu-like links; 9 more tried,2026-10-19
+shinois,no_menu_found,2,,https://www.shinois.com/,,chrome: 0 menu-like links; 5 more tried,2026-12-22
 shion-69-leonard-street,no_menu_found,0,,https://www.69leonardstreet.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 shiraz,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 shisen-hanten,menu_found,32,pdf,https://shisenhanten.com.sg/assets/img/site_images/Shisen-Hanten_Weekend-Brunch-Menu-2026_02072026.pdf,1,,2026-10-16
@@ -3300,6 +3429,7 @@ silvio-nickol-gourmet-restaurant,menu_maybe,9,pdf,https://www.palais-coburg.com/
 simpar,no_menu_found,0,,https://www.restaurantesimpar.com/menu/menu-de-junio-2026.pdf,,chrome: 1 menu-like links; 7 more tried,2026-10-19
 simposio,no_menu_found,1,,https://rogerjulian.es/simposio/,,chrome: 1 menu-like links; 10 more tried,2026-10-20
 simpsons,menu_found,48,html,https://www.simpsonsrestaurant.co.uk/menus/lunch,1,,2026-10-15
+simul,no_menu_found,0,,https://simul.gr/,,chrome: 0 menu-like links; 5 more tried,2026-12-22
 sinae,no_menu_found,1,,https://sinae.jp/,,chrome: 1 menu-like links; 8 more tried,2026-10-19
 sine-by-di-pinto,no_menu_found,0,,https://sinerestaurant.com/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 singlethread,menu_found,13,html,https://singlethreadfarms.com/blog/family-style-in-room-dining/,,chrome: store failed: ValueError,2026-10-18
@@ -3350,6 +3480,7 @@ somssi,menu_found,36,html,https://somssi.nyc/menu/text,1,,2026-10-16
 sonne,menu_maybe,6,pdf,https://www.sonne-scheunenberg.ch/hubfs/Sonne%20Menu%20Oktober%202026.pdf?hsLang=de,1,,2026-10-15
 sonoy,no_menu_found,0,,http://www.restaurantsonoy.nl/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 sons-daughters,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 5 more tried,2026-10-18
+sorahana,no_menu_found,0,,https://sorahana.jp/,,chrome: 0 menu-like links; 6 more tried,2026-12-22
 sorekara,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
 sorn,menu_found,26,pdf,https://sornfinesouthern.com/wp-content/uploads/Classic-Menu.pdf,,chrome: store failed: ValueError,2026-10-18
 sorrel,menu_found,34,html,https://www.sorrelrestaurant.com/menus/,1,,2026-10-16
@@ -3406,6 +3537,7 @@ storchen,no_menu_found,4,,https://storchen-schmidhofen.de/wp-content/uploads/202
 storie-d-amore,menu_found,25,html,https://www.storiedamorerestaurant.it/menu,1,,2026-10-18
 storstad,menu_found,37,html,https://storstad.de/menus/website/abend_en.html,,chrome: store failed: ValueError,2026-10-19
 story,menu_found,18,pdf,https://restaurantstory.co.uk/wp-content/uploads/2024/05/Sample-Vegetarian-Menu.pdf,1,,2026-10-15
+strattoria,menu_maybe,7,pdf,https://www.strattoria.it/wp-content/uploads/2026/10/Strattoria-menu-italiano.pdf,1,,2026-12-22
 stubborn-seed,bot_blocked,0,,,,cloudflare: https://www.stubbornseed.com/: HTTP 403,2026-10-16
 stube-hermitage,no_menu_found,0,,https://stubehermitage.it/,,chrome: 0 menu-like links; 9 more tried,2026-10-19
 studio,menu_found,13,html,https://www.studio.restaurant/menu,1,,2026-10-15
@@ -3419,6 +3551,7 @@ sud-777,no_menu_found,0,,,,chrome: home page has almost no text without JavaScri
 suhring,menu_found,23,pdf,https://restaurantsuhring.com/menu.pdf,1,,2026-10-15
 sui-generis,bot_blocked,0,,,,cloudflare: https://www.ristorantesuigeneris.com/: HTTP 403,2026-10-18
 suinsom,bot_blocked,0,,,,cloudflare: https://www.tyrolhotel.it/it/suinsom-restaurant.html: HTTP 403,2026-10-18
+suis,menu_maybe,10,html,https://suisralfberendsen.com,1,,2026-12-22
 sukiyabashi-jiro,menu_maybe,10,html,https://www.sushi-jiro.jp/en/menu,,chrome: store failed: ValueError,2026-10-18
 sumibiyaki-arashi,menu_maybe,7,html,https://sumibiyakiarashi.com/faqs,,chrome: store failed: ValueError,2026-10-19
 summer-palace,no_menu_found,0,,https://summerpalacegpp.com/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
@@ -3435,6 +3568,7 @@ sushi-harasho,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已�
 sushi-hidetaka,no_menu_found,3,,https://sushihidetaka-sapporo.com/en,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 sushi-hoshiyama,no_menu_found,3,,https://sushi-hoshiyama.com/en/menu,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 sushi-ichi,no_menu_found,2,,https://www.ichisushinj.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
+sushi-ichijo,no_menu_found,2,,https://sushi-ichijo.com/en/menu,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 sushi-inaba,no_menu_found,0,,https://www.restaurantinaba.com/lunch,,chrome: 2 menu-like links; 8 more tried,2026-10-19
 sushi-inoue,no_menu_found,0,,https://sushiinoue.com/lander,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 sushi-kajin,robots,0,,,,robots.txt disallows the home page,2026-10-18
@@ -3451,16 +3585,19 @@ sushi-kissho-by-miyakawa,menu_found,78,html,https://www.raffles.com/london/exper
 sushi-kissui,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
 sushi-komada,no_menu_found,1,,https://ise-komada.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
 sushi-masaki-saito,no_menu_found,0,,https://www.masakisaito.ca/menu/,,chrome: 1 menu-like links; 8 more tried,2026-10-19
+sushi-masashi,no_menu_found,0,,https://sushimasashi.tokyo/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 sushi-masuda,menu_maybe,8,html,https://www.sushimasuda.com/menu,1,,2026-10-15
 sushi-matsumoto,menu_maybe,5,html,https://k-matsumoto.net/%e4%ba%ac%e9%83%bd-%e9%ae%a8-%e3%81%be%e3%81%a4%e3%82%82%e3%81%a8/,,chrome: store failed: ValueError,2026-10-19
 sushi-miyakawa,no_menu_found,0,,https://www.sushi-miyakawa.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
 sushi-mizutani,no_menu_found,4,,https://sushi-mizutani.com/,,chrome: 1 menu-like links; 12 more tried,2026-10-18
 sushi-nakazawa,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
+sushi-nakazawa-dc-federal-triangle,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 13 more tried,2026-12-22
 sushi-nishinokaze,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 sushi-noz,menu_maybe,8,html,https://www.sushinoz.com/,1,,2026-10-15
 sushi-of-gari,menu_found,65,html,https://www.sushiofgari.com/menu-upper-east-side,,chrome: store failed: ValueError,2026-10-19
 sushi-ohata,no_menu_found,3,,https://sushi-ohata.com/file/menu.pdf,,chrome: 1 menu-like links; 5 more tried,2026-10-19
 sushi-okauma,no_menu_found,0,,https://susiokauma.jp/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
+sushi-oya,no_menu_found,0,,https://sushioya.com/,,chrome: 0 menu-like links; 5 more tried,2026-12-22
 sushi-rakumi,no_menu_found,3,,https://sushirakumi.com/en,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 sushi-saito,no_menu_found,1,,https://sushisaitothailand.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
 sushi-saito-tokyo-minato,no_menu_found,0,,https://sushi-saito-sapporo.gorp.jp/,,chrome: 0 menu-like links; 5 more tried,2026-10-18
@@ -3512,6 +3649,7 @@ takagi,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。
 takao-takano,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
 takayama,no_menu_found,0,,https://takayama-kyoto.com/,,chrome: 0 menu-like links; 5 more tried,2026-10-19
 taku,menu_maybe,7,html,https://www.excelsiorhotelernst.com/kulinarik/taku/,1,,2026-10-15
+takumi-tatsuhiro,no_menu_found,1,,https://www.takumi-tatsuhiro.com/,,chrome: 0 menu-like links; 4 more tried,2026-12-22
 tala,menu_found,30,html,https://www.nzherald.co.nz/viva/food-drink/the-viva-top-50-auckland-restaurants-2025/premium/CYNLC3WLTJFPLMJL3GXCHBHXQQ/,1,,2026-10-15
 taller-arzuaga,menu_maybe,10,html,https://www.tallerarzuaga.com/index.php/menu,1,,2026-10-16
 tancredi,menu_maybe,8,pdf,https://tancredi-sirmione.com/wp-content/uploads/2026/06/Menu_ITA_estate26.pdf,1,,2026-10-16
@@ -3521,6 +3659,7 @@ tante-anna,menu_found,14,html,https://tanteanna-restaurant.de/,1,,2026-10-18
 tante-koosje,menu_found,12,html,https://www.tante-koosje.nl/menu_tante_koosje.php,1,,2026-10-15
 tantris,menu_maybe,5,html,https://tantris.de/menue-eckart-witzigmann-tantris-dna/,,chrome: store failed: ValueError,2026-10-18
 tantris-dna,menu_maybe,5,html,https://tantris.de/menue-eckart-witzigmann-tantris-dna/,,chrome: store failed: ValueError,2026-10-19
+taro,menu_maybe,6,html,https://www.taro.cz/menu-1-1-1,1,chrome: found via the sitemap,2026-12-22
 tasca-by-jose-avillez,no_menu_found,1,,https://www.joseavillez.pt/,,chrome: 0 menu-like links; 12 more tried,2026-10-19
 tatau,menu_maybe,5,html,https://www.tatau.es/informacion/,,chrome: store failed: ValueError,2026-10-19
 tate-dining-room,menu_found,30,pdf,https://cdn.shopify.com/s/files/1/0461/5536/6566/files/2609_TATE-WEB_porcelain-menu-sample.pdf?v=1788333736,1,,2026-10-20
@@ -3532,6 +3671,7 @@ tatsu-dallas,no_menu_found,2,,https://www.tatsu-dallas.com/,,chrome: 0 menu-like
 taubenkobel,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
 taverna-del-capitano,menu_maybe,10,html,https://www.tavernadelcapitano.com/50-ricette-50-anni,,chrome: store failed: ValueError,2026-10-19
 taverna-estia,menu_found,14,html,https://www.tavernaestia.it/en/menu/,1,,2026-10-18
+tayta,menu_found,13,html,https://taytarestaurante.com/menu/,1,,2026-12-22
 teatro-kitchen-bar,menu_found,18,pdf,https://teatrokitchenbar.com/wp-content/uploads/2025/01/TEATROES.pdf,,chrome: store failed: ValueError,2026-10-19
 teko,no_menu_found,1,,https://www.teko-by-langerodriguez.de/menue/,,chrome: 1 menu-like links; 7 more tried,2026-10-19
 temporis,no_menu_found,1,,https://bro138pro.com/,,chrome: 0 menu-like links; 4 more tried,2026-10-19
@@ -3540,7 +3680,9 @@ tempura-hanagatami,menu_found,71,pdf,https://mds-assets.marriott.com/cms-platfor
 tempura-kondo,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
 tempura-matsui,menu_found,19,html,https://www.tempuramatsui.com/menu/,1,,2026-10-15
 tempura-motoyoshi,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 5 more tried,2026-10-18
+ten-masa,no_menu_found,0,,https://ten-masa.com/menu,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 tenku-ryugin,menu_maybe,8,html,https://www.nihonryori-ryugin.com/ja/menu/,1,,2026-10-15
+tenoshima,menu_maybe,5,html,https://www.tenoshima.com/menu?menu=%E3%83%86%E3%82%A4%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88%E4%BA%8B%E5%89%8D%E4%BA%88%E7%B4%84,1,chrome: found via the sitemap,2026-12-22
 tenshima,menu_found,22,html,https://tenshima.com/our-menus-chinese/,1,,2026-10-16
 tentazioni,no_menu_found,4,,https://tentazioni-bordeaux.com/,,chrome: 0 menu-like links; 0 more tried,2026-10-19
 tentempura-uchitsu,failed,0,,,,chrome: PageDisconnectedError: 与页面的连接已断开。 版本: 4.1.1.4; 4 more tried,2026-10-18
@@ -3558,6 +3700,7 @@ tetedoie,menu_found,15,html,https://tetedoie.fr/restaurant-gastronomique-tetedoi
 texture,menu_found,31,html,https://www.texturerestaurant.com/,1,,2026-10-15
 thai-diner,menu_found,67,html,https://www.thaidiner.com/home-1,1,,2026-10-15
 thaller,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 13 more tried,2026-10-19
+tharn,menu_found,27,html,https://www.tharnbkk.com/menu,1,,2026-12-22
 the-angel,menu_found,27,html,https://angelhetton.co.uk/festive-menu/,1,,2026-10-16
 the-araki,menu_maybe,6,html,https://the-araki.co.uk/gallery/,,chrome: store failed: ValueError,2026-10-18
 the-bar-room-at-the-modern,menu_found,58,html,https://www.themodernnyc.com/the-bar-room-at-the-modern,1,,2026-10-15
@@ -3578,6 +3721,7 @@ the-clove-club,no_menu_found,0,,,,chrome: home page has almost no text without J
 the-coach,menu_found,49,html,https://thecoachmarlow.co.uk/lunch-dinner,1,,2026-10-15
 the-cottage-in-the-wood,menu_maybe,5,html,https://www.thecottageinthewood.co.uk/sustainability/,,chrome: store failed: ValueError,2026-10-19
 the-cross,menu_found,43,html,https://www.thecrosskenilworth.co.uk/menus,1,,2026-10-15
+the-dabney,menu_found,54,pdf,https://thedabney.com/wp-content/uploads/2026/11/A-la-Carte-Menu-11.6.26.pdf,1,,2026-12-22
 the-dining-room,menu_found,19,pdf,https://hotelcms-production.imgix.net/whatleymanor.com/wp-content/uploads/2026/08/the-dining-room-menu-Alternative-sample-9-courses-175pp.pdf?fm=pdf,1,,2026-10-20
 the-dining-room-at-thelangham-huntington,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
 the-dog-and-gun,menu_found,21,html,http://dogandgunoxenhope.co.uk/?page_id=448,1,,2026-10-15
@@ -3683,9 +3827,12 @@ torien,no_menu_found,0,,,,chrome: home page has almost no text without JavaScrip
 torre-del-saracino,menu_found,42,html,https://torredelsaracino.it/en/the-menu/,1,,2026-10-15
 torrisi,no_menu_found,0,,https://torrisinyc.com/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
 tosara,menu_maybe,6,html,https://tosara.jp/?p=51,,chrome: store failed: ValueError,2026-10-19
+tosca-casole-d-elsa,menu_found,17,html,https://menus.belmond.com/castello-di-casole/tosca/tosca-dinner?response=html&collection=vUABk6MJ&base_lang=en,1,,2026-12-22
 tosca-di-angelo,menu_found,41,pdf,https://mds-assets.marriott.com/cms-platform-for-marriott/hkgkw-tosca-di-angelo/site-images/migrated-images/tosca-di-angelo-2026-10-06-weekday-lunch-menu.pdf,1,,2026-10-16
 totoya,no_menu_found,3,,https://totoya-zerowaste.com/,,chrome: 2 menu-like links; 14 more tried,2026-10-18
+tour-dargent-tokyo,menu_found,12,pdf,https://tourdargent.jp/fileadmin/sites/tourdargent/news/2026/xmas-dinner/dinner-menu.pdf,1,,2026-12-22
 tout-a-fait,menu_found,37,html,https://toutafait.nl/en/menu/,1,,2026-10-15
+toy,menu_found,50,html,https://www.toyristorante.com/es/menu-lorem-ipsum/,1,,2026-12-22
 toya,no_menu_found,3,,http://toya-restaurant.fr/portfolio/nos-menus,,chrome: 1 menu-like links; 6 more tried,2026-10-19
 toyo-eatery,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-10-19
 tozentei,no_menu_found,4,,https://kyototozentei.com/en/menu,,chrome: 1 menu-like links; 12 more tried,2026-10-19
@@ -3709,6 +3856,7 @@ trinity,no_menu_found,0,,https://holytrinityceprimary.org.uk/,,chrome: 0 menu-li
 triptyque,menu_maybe,5,pdf,https://triptyque.nl/wp-content/uploads/2026/10/Menu-website-1-1.pdf,1,,2026-10-15
 trishna,menu_found,47,pdf,https://www.trishnalondon.com/wp-content/uploads/2022/01/Ala-Carte-Menu-2026.pdf,,chrome: store failed: ValueError,2026-10-19
 trivet,menu_found,55,html,https://trivetrestaurant.co.uk/kitchen/,,chrome: store failed: ValueError,2026-10-18
+trois-visages,menu_found,12,html,https://www.troisvisages.jp/en/,1,chrome: found via the site's navigation,2026-12-22
 troisgros,menu_found,18,html,https://www.troisgros.fr/le-bois-sans-feuilles/les-menus-et-la-carte/,1,,2026-10-15
 troyka,no_menu_found,2,,https://troyka.de/vegetarisches-menue,,chrome: 1 menu-like links; 12 more tried,2026-10-19
 truube,menu_maybe,11,pdf,https://www.truube.ch/pdf/truube_menukarte.pdf,1,,2026-10-15
@@ -3729,10 +3877,13 @@ twins-garden,no_menu_found,0,,https://twinsgarden.ru/,,chrome: 0 menu-like links
 txikito,menu_found,38,html,https://www.txikitonyc.com/dinner,1,,2026-10-15
 txispa,menu_found,15,html,https://txispa.com/huerto-propio/,,chrome: store failed: ValueError,2026-10-18
 tyddyn-llan,menu_found,74,html,https://www.tyddynllan.co.uk/north-wales-restaurant/,1,,2026-10-16
+uberto-restaurant,bot_blocked,0,,,,chrome: cloudflare challenge page,2026-12-22
+ubuka,no_menu_found,2,,https://ubuka.jp/menu.html,,chrome: 1 menu-like links; 7 more tried,2026-12-22
 udtryk,menu_found,35,html,https://norrlyst.dk/udtryk/menu,1,,2026-10-20
 uemura,no_menu_found,1,,http://www.ryouriya-uemura.com,,chrome: 1 menu-like links; 5 more tried,2026-10-18
 ugly-butterfly,menu_found,43,pdf,https://www.uglybutterfly.co.uk/s/UB-Sample-Restaurant-Menu-2026.pdf,1,,2026-10-16
 ugo-chan,menu_found,26,html,https://ugochan.com/en/menu/,,chrome: store failed: ValueError,2026-10-19
+ulia,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 4 more tried,2026-12-22
 uliassi,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
 ullrs-gourmetstube,menu_found,14,pdf,https://www.ullrhaus.at/files/gourmet_winter_25_26_info_de.pdf,1,chrome: found via a PDF in the page source,2026-10-20
 ultravioletbypaul-pairet,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-18
@@ -3818,6 +3969,7 @@ vino-locale,menu_found,15,pdf,https://www.urlavinolocale.com/menu/vino-locale-fo
 vintage,menu_maybe,7,html,https://vintagekontich.be/menu-2/,1,,2026-10-15
 vintage-1997,menu_maybe,9,html,https://www.vintage1997.com/i-nostri-menu,1,,2026-10-18
 virtus,menu_found,15,html,https://www.virtus-paris.com/menus-carte/,1,,2026-10-15
+visione,no_menu_found,0,,https://en.ristorantevisione.it/restaurant-list,,chrome: 2 menu-like links; 11 more tried,2026-12-22
 vista,menu_found,24,pdf,https://cdn.prod.website-files.com/6912211b14b346e4e0e31f41/6a9151f84300d3aef47f97a4_MENU_VISTA_2026.pdf,1,,2026-10-15
 vista-restaurant-food-bar,menu_maybe,11,pdf,https://www.vistawillemstad.nl/wp-content/uploads/2026/09/kaart-website-2.pdf,,chrome: store failed: ValueError,2026-10-19
 vistas,robots,0,,,,chrome: robots.txt disallows the home page,2026-10-19
@@ -3860,6 +4012,7 @@ white-swan,no_menu_found,3,,https://www.whiteswanatfence.co.uk/menu-examples/,,c
 whitegrass,menu_maybe,5,html,https://whitegrass.com/about/videos/,,chrome: store failed: ValueError,2026-10-19
 wielandshohe,no_menu_found,3,,https://www.wielandshoehe.de/wp-content/uploads/vegetarisches-Menue.pdf,,chrome: 1 menu-like links; 15 more tried,2026-10-19
 wiesen,menu_found,30,html,https://en.wiesen-restaurant.nl/fine-casual-a-la-carte,1,,2026-10-15
+wild-atelier,menu_maybe,11,html,https://www.echoput.nl/gastronomie/grand-bistro-echo,1,chrome: found via the site's navigation,2026-12-22
 wild-common,menu_found,21,html,https://www.wildcommoncharleston.com/menus/,1,,2026-10-15
 wild-honey,bot_blocked,0,,,,cloudflare challenge page,2026-10-15
 wild-honey-inn,no_menu_found,2,,https://www.wildhoneyinn.com/food/,,chrome: 1 menu-like links; 12 more tried,2026-10-19
@@ -3885,6 +4038,7 @@ worgotter,no_menu_found,1,,https://www.xn--wrgtter-90ac.at/,,chrome: 0 menu-like
 wullenwever,menu_maybe,9,html,https://www.wullenwever.de/karte.html,,chrome: store failed: ValueError,2026-10-19
 xin-rong-ji,no_menu_found,0,,https://www.xinrongji.com/home,,chrome: 0 menu-like links; 4 more tried,2026-10-18
 y-east,no_menu_found,0,,https://yeastseoul.co.kr/MENU,,chrome: 1 menu-like links; 8 more tried,2026-10-19
+yakumo-uezu,menu_maybe,7,html,https://www.yakumo-uezu.com/,1,,2026-12-22
 yamada,menu_found,18,pdf,https://www.yamadanewyork.com/s/yamada_menu_winter_1222.pdf,1,,2026-10-18
 yamazato,menu_found,20,pdf,https://theokuratokyo.jp/wp-content/uploads/2026/03/yamazato-lunch-en-202604.pdf,1,,2026-10-18
 yamazato-amsterdam,menu_found,24,pdf,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+October+2026.pdf,1,,2026-10-15
@@ -3909,12 +4063,14 @@ yoshino,no_menu_found,0,,,,chrome: home page has almost no text without JavaScri
 yoshinori,no_menu_found,1,,https://www.yoshinori-paris.com/menus-carte/,,chrome: 1 menu-like links; 15 more tried,2026-10-19
 yoso,no_menu_found,2,,https://yoso-omakase.com/s/MENU-E-RECOMENDACOES-YOSO-2026.pdf,,chrome: 1 menu-like links; 9 more tried,2026-10-19
 yotaro-honten,no_menu_found,4,,https://yotaro.co.jp/menu,,chrome: 2 menu-like links; 11 more tried,2026-10-18
+yotsuya-minemura,no_menu_found,1,,https://yotsuya-minemura.com/en/menu,,chrome: 1 menu-like links; 12 more tried,2026-12-22
 yozora,menu_maybe,9,pdf,https://restaurant-yozora.com/media/original/menu-yozora.pdf,1,,2026-10-15
 yu-dao,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 7 more tried,2026-10-19
 yu-yue-heen,menu_found,43,html,https://www.fourseasons.com/guangzhou/dining/restaurants/yu_yue_heen/a-la-carte/,1,,2026-10-18
 yuenji,menu_found,70,pdf,https://yuen-ji.com/wp-content/uploads/2025/11/YUENJI-MENU251121.pdf,1,,2026-10-18
 yugen,menu_found,28,html,https://yugenchicago.com/?page_id=125,1,,2026-10-16
 yugen-osaka,menu_maybe,7,html,https://www.yugen-osaka.jp/en.html,,chrome: store failed: ValueError,2026-10-18
+yugin,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 6 more tried,2026-12-22
 yugo-the-bunker,menu_found,37,html,https://www.yugothebunker.com/en/yugo/menu-japanese-haute-cuisine,1,,2026-10-16
 yun-jing,menu_found,78,html,https://www.raffles.com/london/experiences/courtside-menu/,,chrome: store failed: ValueError,2026-10-18
 yunico,menu_maybe,11,pdf,https://www.kamehabonn.de/fileadmin/kameha/Ressources/Speisekarten/Yunico/Yunico_Speisenkarte.pdf,1,,2026-10-20
@@ -3946,6 +4102,7 @@ zia,menu_found,30,html,https://ziarestaurant.com/en/the-menu/,1,,2026-10-15
 zilte,menu_found,56,html,https://www.zilte.be/en/menu,1,,2026-10-15
 zimmerl,no_menu_found,0,,https://www.restaurantzimmerl.at/,,chrome: 0 menu-like links; 6 more tried,2026-10-19
 zinan,no_menu_found,0,,,,chrome: home page has almost no text without JavaScript; 12 more tried,2026-10-19
+zlata-praha,menu_found,47,html,https://www.zlatapraharestaurant.cz/en/menu,1,,2026-12-22
 zoe,menu_maybe,8,pdf,https://www.restaurant-zoe.com/_files/ugd/c59010_36239e07398a4d0892697b0ee7b65d0b.pdf,1,,2026-10-15
 zoldering,menu_maybe,7,pdf,https://www.zoldering.nl/_files/ugd/c997aa_32f1769ae08f49a4bc1930864560f823.pdf,1,,2026-10-15
 zoli,menu_found,41,html,https://www.zolispizza.com/menu,1,,2026-10-15

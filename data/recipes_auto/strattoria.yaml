@@ -1,0 +1,5 @@
+start: https://www.strattoria.it/
+steps:
+- follow:
+    href_matches: Strattoria\-menu\-italiano\.pdf
+content: pdf

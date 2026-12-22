@@ -1,0 +1,5 @@
+start: https://restaurant-apicius.com/
+steps:
+- follow:
+    href_matches: 22102026\-CARTE\-SITE\-FINAL\-5\.pdf
+content: pdf

@@ -1,0 +1,5 @@
+start: https://www.duetbydavidtoutain.com/our-menus
+steps:
+- follow:
+    href_matches: a\-la\-carte\-menu\-261201\.pdf
+content: pdf

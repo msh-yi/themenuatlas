@@ -14,3 +14,8 @@ kitchen,,aggregator_host,https://my-kitchen-ronago.business.site/,website was a 
 five-foot-road,867a71d3e4be0cb303eaea9358f46f1d499299581dec3786fb425897c25d3296,shared_document,,same document as aji (Aji's set-menu PDF on the shared mgm.mo site)
 bar-jamon,dad86482e0849526ce3a8b8cccf8199438ffd52686cfdfed01da9eb9bc92d25d,shared_document,,same document as casa-mono (casamononyc.com/menus; Bar Jamon's website is Casa Mono's)
 kikunoi-roan,ce5aa1e4644a5d36840c6a1834ca8ecf2e47533bec4751a84316f939730bb5aa,shared_document,,same document as kikunoi-honten (kikunoi.jp site page)
+le-relais-de-la-poste,19598a725d18dcdc20a08401478f9825383460e5d0c1d39e9e09eb002589fb9a,wrong_website,https://www.relaisposte.com/fr/,"website was that of Relais de la Poste, Magescq"
+le-relais-de-la-poste,ab33bb770b7fb01e84e796416d85b924374ec081e7528b3f8a411bb7bfaa6801,wrong_website,https://www.relaisposte.com/fr/,"website was that of Relais de la Poste, Magescq"
+les-fresques,2bb6164ea2208fdd774e614ea5676e73170291d0b465b262ae3dad156f96a9af,wrong_website,https://vigiers.com,"website was that of Les Fresques, Monestier"
+les-fresques,31d18ac7f0d7a20eb278c1a197a896d772a9ed4642c86e3afb60b678d6020e3a,wrong_website,https://vigiers.com,"website was that of Les Fresques, Monestier"
+les-fresques,3aae0c8b6fa92f56e76e222da5399976293b0737abae17ef46217f135ebb21dc,wrong_website,https://vigiers.com,"website was that of Les Fresques, Monestier"

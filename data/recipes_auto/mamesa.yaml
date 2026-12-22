@@ -1,0 +1,5 @@
+start: https://www.weisseskreuz.it/kulinarik/fine-dining/
+steps:
+- follow:
+    href_matches: Mamesa_Menue\.pdf
+content: pdf

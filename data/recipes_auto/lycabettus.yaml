@@ -1,0 +1,5 @@
+start: https://www.lycabettusrestaurant.com/
+steps:
+- follow:
+    href_matches: GLUTEN\-FREE\-DEGUSTATION\-WITH\-PRICES\-2026\.pdf
+content: pdf
