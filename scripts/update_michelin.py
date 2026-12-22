@@ -39,6 +39,8 @@ ALIASES = ROOT / "data/seed/michelin_aliases.csv"
 # parts of district names that many places share
 NOT_PLACES = set("new old san santa saint the city town district road street north south east west central "
                  "centro area region les hotel restaurant".split())
+# city pages that give only the district: Chaoyang alone is a city in Liaoning
+DISTRICTS_OF = ("Beijing", "Shanghai")
 STALE = 3  # a page whose newest guide is this many years behind the others adds no restaurants
 PREFIX = "List of Michelin-starred restaurants in "
 
@@ -205,7 +207,9 @@ def _locate(http: Http, x: dict, wd: dict) -> None:
             x["website"], x["website_source"] = clean_site(found["website"]), source
         if not x["lat"] and found.get("lat") is not None:
             x["lat"], x["lon"], x["coord_precision"] = round(found["lat"], 4), round(found["lon"], 4), "exact"
-    for precision, hit in (("city", lambda: x["city"] and city_center(http, x["city"], x["country"])),
+    page = next((c for c in DISTRICTS_OF if f"{PREFIX}{c}@" in x["list_sources"]), None)
+    for precision, hit in (("city", lambda: page and city_center(http, f"{x['city']}, {page}", x["country"])),
+                           ("city", lambda: x["city"] and city_center(http, x["city"], x["country"])),
                            ("country", lambda: country_center(http, x["country"]))):
         if not x["lat"] and (c := hit()):
             x["lat"], x["lon"], x["coord_precision"] = round(c[0], 4), round(c[1], 4), precision
