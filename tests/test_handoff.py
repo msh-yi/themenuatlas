@@ -338,3 +338,9 @@ def test_exclusion_without_a_hash_spares_menus_from_the_real_website(session, bu
     assert menu.excluded_reason is None
     row["normalized_hash"] = menu.normalized_hash  # one named menu goes, whatever its site
     assert exclude(session, items_from([], [row]))["menus"] == 1
+    row["normalized_hash"] = ""
+    menu.excluded_reason = "aggregator_host"  # hidden earlier; a file host is no proof it's right
+    session.commit()
+    counts = exclude(session, items_from([], [row]), apply=True)
+    session.refresh(menu)
+    assert not counts["menus_restored"] and menu.excluded_reason == "aggregator_host"

@@ -83,7 +83,9 @@ def exclude(session: Session, items: list[dict], apply: bool = False, undo: bool
             elif from_wrong:
                 if reason is None:
                     flag[m], _ = i["reason"], hit.add(h)
-            elif reason == i["reason"]:  # flagged by the old rule; its menu came from elsewhere
+            elif reason == i["reason"] == "search_rejected":
+                # flagged by the old rule; its menu came from elsewhere. Hand-listed exclusions
+                # stay: a wrong page's PDF is often on a file host with another name.
                 flag[m], _ = None, back.add(h)
                 counts["menus_restored"] += 1
         counts[f"menus_{i['reason']}"] += len(hit) if not undo else len(back)
