@@ -38,7 +38,7 @@ W50B_YEAR = 2025
 PAGE_COUNTRY = {
     "Abu Dhabi": "AE", "Dubai": "AE", "American Northeast Cities": "US", "the American South": "US",
     "the American Southwest": "US", "California": "US", "Chicago": "US", "Colorado": "US",
-    "Florida": "US", "New York City": "US", "Texas": "US", "Washington, D.C.": "US",
+    "Florida": "US", "Fujian": "CN", "Hunan": "CN", "New York City": "US", "Texas": "US", "Washington, D.C.": "US",
     "Argentina": "AR", "Austria": "AT", "Beijing": "CN", "Chengdu": "CN", "Guangzhou": "CN",
     "Hangzhou": "CN", "Shanghai": "CN", "Belgium and Luxembourg": "BE", "Berlin": "DE",
     "Germany": "DE", "Brazil": "BR", "Croatia": "HR", "Denmark": "DK", "Doha": "QA",
